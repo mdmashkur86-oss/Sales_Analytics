@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Region,City,Category,Product,Quantity,Unit_Price,Discount,Sales,Profit,Payment_Mode
+ORD-10381,2025-01-02,North,Delhi,Clothing,T-Shirt,3,705.21,0.05,2009.85,734.12,UPI
+ORD-10773,2025-01-02,East,Patna,Furniture,Office Chair,5,6225.28,0.15,26457.44,5668.83,Debit Card
+ORD-10901,2025-01-02,East,Patna,Clothing,Jeans,6,1718.4,0.05,9794.88,2193.03,Debit Card
+ORD-10845,2025-01-02,West,Surat,Clothing,Jacket,6,2876.76,0.0,17260.56,4133.81,UPI
+ORD-10846,2025-01-02,North,Chandigarh,Clothing,Jeans,7,1655.1,0.05,11006.41,2063.11,Credit Card
+ORD-10465,2025-01-03,East,Bhubaneswar,Electronics,Headphones,4,1694.95,0.05,6440.81,2100.8,Debit Card
+ORD-10104,2025-01-03,South,Kochi,Electronics,Keyboard,4,1150.96,0.15,3913.26,1293.2,Credit Card
+ORD-11190,2025-01-03,North,Jaipur,Furniture,Desk,5,8776.65,0.2,35106.6,11543.07,UPI
+ORD-10707,2025-01-03,North,Chandigarh,Clothing,Jacket,1,3026.29,0.2,2421.03,655.61,Debit Card
+ORD-10575,2025-01-03,East,Kolkata,Clothing,Jeans,2,2087.53,0.1,3757.55,766.9,UPI
+ORD-10303,2025-01-04,North,Chandigarh,Electronics,Mouse,3,765.04,0.0,2295.12,657.42,Credit Card
+ORD-11070,2025-01-04,West,Surat,Electronics,Monitor,4,11020.57,0.0,44082.28,13619.18,UPI
+ORD-11175,2025-01-04,South,Chennai,Home & Kitchen,Bedsheet,1,1374.83,0.1,1237.35,300.59,Cash
+ORD-10790,2025-01-05,North,Jaipur,Electronics,Keyboard,2,1117.01,0.0,2234.02,651.55,UPI
+ORD-10801,2025-01-05,North,Chandigarh,Furniture,Bookshelf,3,3827.8,0.0,11483.4,2956.23,Credit Card
+ORD-11038,2025-01-06,North,Delhi,Clothing,Jacket,7,2854.38,0.05,18981.63,4572.27,Credit Card
+ORD-10410,2025-01-06,South,Kochi,Clothing,Jeans,1,1898.11,0.05,1803.2,623.03,Net Banking
+ORD-10839,2025-01-06,South,Kochi,Clothing,T-Shirt,5,795.1,0.05,3776.72,1035.84,Net Banking
+ORD-10889,2025-01-06,West,Mumbai,Electronics,Monitor,1,11113.09,0.1,10001.78,1952.87,Credit Card
+ORD-11121,2025-01-06,West,Pune,Furniture,Lamp,1,1479.31,0.15,1257.41,521.46,Credit Card
+ORD-10478,2025-01-07,West,Mumbai,Electronics,Headphones,7,1643.39,0.1,10353.36,3906.58,Cash
+ORD-10415,2025-01-07,South,Chennai,Home & Kitchen,Cookware Set,7,3633.94,0.0,25437.58,6746.82,Debit Card
+ORD-10233,2025-01-08,East,Patna,Electronics,Mouse,4,566.9,0.0,2267.6,596.62,UPI
+ORD-10540,2025-01-08,North,Delhi,Clothing,T-Shirt,2,762.15,0.0,1524.3,312.32,UPI
+ORD-10300,2025-01-08,South,Bengaluru,Home & Kitchen,Bedsheet,2,1568.68,0.0,3137.36,1021.55,Cash
+ORD-11167,2025-01-09,Central,Indore,Clothing,Jeans,6,1780.35,0.15,9079.78,1668.11,Credit Card
+ORD-10369,2025-01-09,North,Delhi,Furniture,Lamp,5,1526.08,0.2,6104.32,2186.82,Credit Card
+ORD-10821,2025-01-09,East,Guwahati,Home & Kitchen,Bedsheet,1,1398.72,0.0,1398.72,373.32,Net Banking
+ORD-10272,2025-01-09,West,Pune,Home & Kitchen,Mixer,5,2411.3,0.1,10850.85,2082.07,Cash
+ORD-10170,2025-01-09,East,Guwahati,Electronics,Headphones,6,1726.14,0.1,9321.16,1999.03,UPI
+ORD-10429,2025-01-10,East,Guwahati,Home & Kitchen,Bedsheet,3,1392.5,0.0,4177.5,1624.19,Credit Card
+ORD-11180,2025-01-10,West,Mumbai,Clothing,Jacket,5,3651.5,0.2,14606.0,5246.89,UPI
+ORD-10454,2025-01-10,South,Kochi,Clothing,Shoes,5,2889.9,0.05,13727.02,3444.52,UPI
+ORD-10830,2025-01-11,North,Chandigarh,Electronics,Monitor,1,11091.54,0.0,11091.54,2930.57,UPI
+ORD-10138,2025-01-12,North,Chandigarh,Home & Kitchen,Bedsheet,4,1601.08,0.2,5123.46,1178.66,Credit Card
+ORD-10385,2025-01-12,North,Jaipur,Furniture,Office Chair,4,5982.63,0.1,21537.47,6504.84,Credit Card
+ORD-10787,2025-01-12,East,Bhubaneswar,Home & Kitchen,Bedsheet,6,1636.64,0.2,7855.87,3055.77,UPI
+ORD-10147,2025-01-13,West,Pune,Electronics,Mouse,1,712.75,0.05,677.11,253.7,UPI
+ORD-10663,2025-01-13,West,Mumbai,Clothing,Jacket,6,2833.72,0.05,16152.2,4594.35,UPI
+ORD-10970,2025-01-14,South,Kochi,Electronics,Headphones,2,1856.35,0.0,3712.7,1528.63,UPI
+ORD-10117,2025-01-14,West,Mumbai,Home & Kitchen,Bedsheet,5,1557.65,0.1,7009.43,2029.66,Cash
+ORD-10844,2025-01-14,North,Lucknow,Clothing,Jeans,4,1989.16,0.0,7956.64,1541.44,UPI
+ORD-10328,2025-01-14,West,Surat,Electronics,Headphones,7,1896.89,0.1,11950.41,2189.22,UPI
+ORD-10870,2025-01-15,North,Jaipur,Electronics,Mouse,3,754.59,0.15,1924.2,550.5,Credit Card
+ORD-10817,2025-01-16,North,Chandigarh,Electronics,Mouse,1,661.0,0.1,594.9,148.99,Credit Card
+ORD-10056,2025-01-16,Central,Bhopal,Furniture,Lamp,4,1444.49,0.15,4911.27,1328.74,Debit Card
+ORD-10562,2025-01-16,Central,Raipur,Electronics,Monitor,7,10490.86,0.05,69764.22,18351.23,Credit Card
+ORD-11099,2025-01-16,North,Jaipur,Home & Kitchen,Cookware Set,1,3263.51,0.1,2937.16,564.55,Credit Card
+ORD-11019,2025-01-16,Central,Raipur,Electronics,Headphones,7,1620.31,0.1,10207.95,3213.88,UPI
+ORD-10250,2025-01-16,Central,Bhopal,Clothing,Jeans,1,2042.35,0.15,1736.0,692.07,UPI
+ORD-10902,2025-01-16,Central,Indore,Home & Kitchen,Bedsheet,5,1535.16,0.1,6908.22,1796.24,Debit Card
+ORD-11110,2025-01-17,East,Guwahati,Clothing,Jeans,7,1601.06,0.15,9526.31,3236.68,UPI
+ORD-10811,2025-01-17,Central,Raipur,Electronics,Keyboard,5,1030.22,0.0,5151.1,1264.51,UPI
+ORD-10397,2025-01-17,Central,Raipur,Electronics,Mouse,3,643.52,0.0,1930.56,386.7,Credit Card
+ORD-10352,2025-01-17,North,Jaipur,Electronics,Headphones,4,1885.08,0.05,7163.3,2588.29,Cash
+ORD-10574,2025-01-18,East,Bhubaneswar,Clothing,Jeans,6,1721.94,0.0,10331.64,4002.0,Credit Card
+ORD-10584,2025-01-19,Central,Raipur,Clothing,T-Shirt,3,825.29,0.05,2352.08,826.7,Credit Card
+ORD-10848,2025-01-19,South,Kochi,Electronics,Headphones,3,1948.56,0.0,5845.68,1825.69,UPI
+ORD-10699,2025-01-19,West,Pune,Electronics,Mouse,5,712.49,0.05,3384.33,882.71,UPI
+ORD-10546,2025-01-20,Central,Bhopal,Clothing,Shoes,7,2211.92,0.1,13935.1,4832.84,UPI
+ORD-10898,2025-01-20,Central,Raipur,Electronics,Headphones,7,1766.28,0.15,10509.37,2049.8,Net Banking
+ORD-10887,2025-01-20,South,Kochi,Furniture,Desk,1,8840.26,0.1,7956.23,1527.49,Credit Card
+ORD-10542,2025-01-21,East,Patna,Clothing,T-Shirt,2,641.43,0.15,1090.43,322.17,Debit Card
+ORD-10858,2025-01-21,North,Delhi,Electronics,Keyboard,6,1127.59,0.0,6765.54,1652.7,UPI
+ORD-11026,2025-01-21,Central,Nagpur,Electronics,Keyboard,3,1099.82,0.1,2969.51,703.19,UPI
+ORD-11021,2025-01-21,East,Guwahati,Furniture,Bookshelf,5,4832.44,0.15,20537.87,5753.32,Credit Card
+ORD-10150,2025-01-22,North,Jaipur,Electronics,Headphones,3,1701.92,0.15,4339.9,877.42,Cash
+ORD-11136,2025-01-22,East,Patna,Clothing,Jacket,7,3505.23,0.1,22082.95,6049.51,Debit Card
+ORD-10619,2025-01-23,Central,Raipur,Furniture,Office Chair,3,5195.35,0.15,13248.14,3561.77,Cash
+ORD-10279,2025-01-24,North,Jaipur,Electronics,Mouse,5,615.55,0.1,2769.97,831.47,Debit Card
+ORD-10036,2025-01-24,West,Ahmedabad,Furniture,Lamp,2,1348.94,0.2,2158.3,814.05,UPI
+ORD-11035,2025-01-25,South,Kochi,Furniture,Bookshelf,7,3942.59,0.0,27598.13,7617.96,UPI
+ORD-10045,2025-01-25,South,Kochi,Electronics,Keyboard,3,1367.18,0.2,3281.23,602.77,Net Banking
+ORD-10518,2025-01-25,South,Bengaluru,Electronics,Monitor,3,9123.54,0.0,27370.62,10060.93,Cash
+ORD-10387,2025-01-25,East,Patna,Home & Kitchen,Cookware Set,1,3029.71,0.0,3029.71,1253.94,Credit Card
+ORD-10899,2025-01-26,Central,Raipur,Electronics,Keyboard,6,1268.76,0.1,6851.3,2348.44,UPI
+ORD-11022,2025-01-27,Central,Nagpur,Electronics,Monitor,4,10761.22,0.0,43044.88,8752.04,Cash
+ORD-10659,2025-01-27,Central,Bhopal,Home & Kitchen,Mixer,2,2447.62,0.05,4650.48,1679.64,Net Banking
+ORD-11055,2025-01-28,East,Bhubaneswar,Furniture,Lamp,5,1718.61,0.2,6874.44,1282.22,Debit Card
+ORD-10069,2025-01-28,Central,Raipur,Furniture,Bookshelf,4,4033.08,0.0,16132.32,3241.93,Net Banking
+ORD-11027,2025-01-29,East,Bhubaneswar,Electronics,Monitor,2,11100.7,0.1,19981.26,4332.19,Credit Card
+ORD-10127,2025-01-29,West,Ahmedabad,Electronics,Monitor,6,8234.36,0.2,39524.93,12151.5,Cash
+ORD-10217,2025-01-29,West,Mumbai,Clothing,T-Shirt,3,809.29,0.0,2427.87,996.65,UPI
+ORD-11096,2025-01-30,East,Kolkata,Home & Kitchen,Bedsheet,7,1527.82,0.05,10160.0,3078.44,UPI
+ORD-10439,2025-01-30,South,Chennai,Electronics,Headphones,7,1872.04,0.05,12449.07,3403.6,UPI
+ORD-10280,2025-01-31,West,Ahmedabad,Electronics,Mouse,4,557.87,0.0,2231.48,688.87,UPI
+ORD-11122,2025-01-31,West,Surat,Electronics,Monitor,3,11027.86,0.0,33083.58,12680.69,Net Banking
+ORD-10431,2025-01-31,South,Hyderabad,Furniture,Bookshelf,4,4803.9,0.1,17294.04,4380.79,UPI
+ORD-10246,2025-01-31,North,Lucknow,Electronics,Keyboard,1,1216.53,0.2,973.22,401.14,UPI
+ORD-10678,2025-01-31,South,Bengaluru,Furniture,Desk,5,9093.49,0.1,40920.71,14258.85,UPI
+ORD-10196,2025-02-01,West,Surat,Clothing,T-Shirt,2,704.14,0.1,1267.45,437.36,Net Banking
+ORD-10007,2025-02-01,South,Hyderabad,Electronics,Headphones,1,2039.73,0.0,2039.73,604.76,Debit Card
+ORD-10881,2025-02-01,Central,Nagpur,Clothing,T-Shirt,5,751.59,0.05,3570.05,948.59,Cash
+ORD-10753,2025-02-01,Central,Nagpur,Furniture,Bookshelf,3,4561.74,0.0,13685.22,5106.85,Debit Card
+ORD-10728,2025-02-02,North,Delhi,Clothing,Shoes,1,2668.53,0.15,2268.25,544.66,UPI
+ORD-10172,2025-02-02,South,Hyderabad,Clothing,Jeans,2,1892.54,0.1,3406.57,1320.32,Debit Card
+ORD-10695,2025-02-02,East,Patna,Electronics,Headphones,5,1595.75,0.0,7978.75,1934.16,UPI
+ORD-10001,2025-02-02,Central,Nagpur,Clothing,Jeans,5,1958.09,0.2,7832.36,1819.6,Cash
+ORD-10359,2025-02-03,East,Kolkata,Clothing,Jeans,4,2087.0,0.05,7930.6,2845.14,Debit Card
+ORD-10133,2025-02-03,North,Jaipur,Electronics,Monitor,6,9574.8,0.0,57448.8,20358.53,UPI
+ORD-10910,2025-02-03,East,Patna,Electronics,Keyboard,7,1232.99,0.0,8630.93,2387.03,Credit Card
+ORD-10826,2025-02-03,West,Surat,Electronics,Headphones,5,1703.09,0.05,8089.68,2027.46,Cash
+ORD-10033,2025-02-03,Central,Raipur,Electronics,Mouse,1,602.11,0.15,511.79,183.79,Debit Card
+ORD-10700,2025-02-04,Central,Indore,Home & Kitchen,Cookware Set,3,4088.79,0.05,11653.05,4828.48,UPI
+ORD-10791,2025-02-04,North,Chandigarh,Clothing,Jeans,3,1686.49,0.05,4806.5,1733.91,Net Banking
+ORD-10376,2025-02-04,West,Mumbai,Clothing,Shoes,4,2766.06,0.05,10511.03,3306.31,UPI
+ORD-10977,2025-02-04,West,Mumbai,Electronics,Monitor,7,9436.06,0.0,66052.42,22070.72,UPI
+ORD-10010,2025-02-04,West,Ahmedabad,Furniture,Office Chair,4,6140.49,0.2,19649.57,6855.21,Credit Card
+ORD-10581,2025-02-04,South,Chennai,Home & Kitchen,Water Bottle,3,394.84,0.1,1066.07,343.23,Cash
+ORD-10243,2025-02-04,West,Ahmedabad,Electronics,Keyboard,1,1037.1,0.0,1037.1,254.01,Net Banking
+ORD-10674,2025-02-04,Central,Raipur,Furniture,Desk,2,7710.87,0.05,14650.65,6012.52,Net Banking
+ORD-10951,2025-02-04,West,Surat,Clothing,Jacket,3,3365.08,0.1,9085.72,3709.46,Credit Card
+ORD-10218,2025-02-05,West,Mumbai,Electronics,Headphones,6,1695.94,0.0,10175.64,3349.12,Credit Card
+ORD-10087,2025-02-05,South,Bengaluru,Clothing,Shoes,4,2252.44,0.1,8108.78,2459.51,UPI
+ORD-10588,2025-02-06,North,Delhi,Home & Kitchen,Cookware Set,4,3681.74,0.2,11781.57,3345.22,UPI
+ORD-10891,2025-02-06,West,Pune,Clothing,Jeans,1,2108.41,0.05,2002.99,763.22,UPI
+ORD-10258,2025-02-07,South,Kochi,Clothing,Jacket,2,3515.25,0.15,5975.93,1354.23,UPI
+ORD-10580,2025-02-07,West,Surat,Furniture,Office Chair,6,6275.98,0.0,37655.88,10625.31,UPI
+ORD-10583,2025-02-08,North,Delhi,Electronics,Monitor,1,8490.03,0.0,8490.03,1783.65,Net Banking
+ORD-10460,2025-02-08,South,Chennai,Furniture,Office Chair,3,5451.48,0.0,16354.44,4176.94,Cash
+ORD-11166,2025-02-08,Central,Bhopal,Electronics,Headphones,4,1763.17,0.0,7052.68,1954.09,UPI
+ORD-10818,2025-02-08,West,Pune,Electronics,Monitor,2,10787.53,0.0,21575.06,5967.27,UPI
+ORD-10171,2025-02-08,Central,Bhopal,Furniture,Lamp,6,1616.01,0.2,7756.85,2708.66,Credit Card
+ORD-10516,2025-02-08,Central,Bhopal,Electronics,Mouse,5,648.77,0.0,3243.85,818.02,UPI
+ORD-10322,2025-02-09,East,Bhubaneswar,Clothing,T-Shirt,6,682.83,0.05,3892.13,873.35,UPI
+ORD-10480,2025-02-09,West,Ahmedabad,Electronics,Monitor,1,11175.76,0.2,8940.61,3527.6,Credit Card
+ORD-10310,2025-02-09,East,Guwahati,Electronics,Keyboard,5,1196.33,0.1,5383.48,1174.3,Net Banking
+ORD-10808,2025-02-10,South,Bengaluru,Home & Kitchen,Cookware Set,2,3470.95,0.05,6594.8,1325.24,Net Banking
+ORD-10873,2025-02-11,South,Bengaluru,Furniture,Desk,4,8203.37,0.1,29532.13,11288.28,UPI
+ORD-10501,2025-02-11,East,Patna,Clothing,Jeans,4,1711.67,0.2,5477.34,2174.96,Debit Card
+ORD-10120,2025-02-11,South,Kochi,Electronics,Headphones,2,1659.91,0.1,2987.84,583.58,Net Banking
+ORD-11020,2025-02-12,West,Pune,Home & Kitchen,Mixer,4,3062.35,0.05,11636.93,4630.94,Credit Card
+ORD-10538,2025-02-12,West,Ahmedabad,Electronics,Monitor,6,10142.43,0.2,48683.66,11745.97,UPI
+ORD-10726,2025-02-12,West,Ahmedabad,Electronics,Mouse,7,714.33,0.05,4750.29,1006.02,UPI
+ORD-10365,2025-02-12,North,Delhi,Electronics,Mouse,3,680.88,0.05,1940.51,757.36,UPI
+ORD-11157,2025-02-13,North,Lucknow,Electronics,Headphones,1,1820.89,0.0,1820.89,608.1,UPI
+ORD-10778,2025-02-13,Central,Bhopal,Furniture,Desk,6,8857.23,0.2,42514.7,12461.66,Credit Card
+ORD-10313,2025-02-13,South,Hyderabad,Clothing,T-Shirt,2,719.55,0.2,1151.28,377.04,Cash
+ORD-10497,2025-02-13,West,Mumbai,Electronics,Keyboard,1,1181.01,0.1,1062.91,300.0,UPI
+ORD-11050,2025-02-13,South,Chennai,Clothing,Jacket,1,3704.95,0.05,3519.7,1235.87,Net Banking
+ORD-10863,2025-02-13,South,Bengaluru,Electronics,Mouse,4,703.18,0.15,2390.81,782.64,UPI
+ORD-10946,2025-02-13,Central,Raipur,Clothing,T-Shirt,7,658.56,0.0,4609.92,1699.56,UPI
+ORD-10724,2025-02-13,East,Kolkata,Clothing,T-Shirt,1,643.49,0.1,579.14,207.5,Cash
+ORD-10198,2025-02-13,North,Jaipur,Home & Kitchen,Mixer,5,3166.99,0.0,15834.95,4299.53,Net Banking
+ORD-10418,2025-02-14,Central,Nagpur,Clothing,Shoes,5,2304.08,0.05,10944.38,3267.65,Credit Card
+ORD-10784,2025-02-14,North,Delhi,Clothing,T-Shirt,5,617.12,0.15,2622.76,792.11,UPI
+ORD-10783,2025-02-14,North,Chandigarh,Clothing,Shoes,5,2516.93,0.0,12584.65,2699.68,UPI
+ORD-10386,2025-02-14,North,Jaipur,Clothing,Shoes,7,2621.17,0.0,18348.19,3555.84,UPI
+ORD-10436,2025-02-15,West,Pune,Furniture,Lamp,2,1397.3,0.15,2375.41,828.17,UPI
+ORD-10874,2025-02-15,West,Ahmedabad,Furniture,Lamp,1,1585.25,0.15,1347.46,326.66,Cash
+ORD-10221,2025-02-16,East,Guwahati,Furniture,Lamp,1,1674.17,0.05,1590.46,313.29,UPI
+ORD-10018,2025-02-16,South,Chennai,Clothing,Shoes,7,2240.75,0.2,12548.2,4960.04,UPI
+ORD-10759,2025-02-16,East,Bhubaneswar,Clothing,Jacket,5,2861.17,0.2,11444.68,4518.92,Credit Card
+ORD-11005,2025-02-16,Central,Raipur,Home & Kitchen,Mixer,4,3028.61,0.15,10297.27,2898.95,UPI
+ORD-10157,2025-02-16,West,Ahmedabad,Clothing,T-Shirt,3,715.83,0.0,2147.49,492.09,Net Banking
+ORD-10945,2025-02-17,Central,Raipur,Clothing,T-Shirt,5,776.81,0.1,3495.64,963.59,Cash
+ORD-10434,2025-02-17,West,Pune,Clothing,Shoes,6,2715.38,0.0,16292.28,3628.12,UPI
+ORD-10705,2025-02-17,North,Jaipur,Home & Kitchen,Bedsheet,6,1578.74,0.1,8525.2,2871.11,Cash
+ORD-10074,2025-02-17,North,Lucknow,Clothing,Jeans,7,2112.61,0.0,14788.27,5721.29,Cash
+ORD-10670,2025-02-18,North,Delhi,Electronics,Keyboard,6,1330.84,0.1,7186.54,2488.62,Debit Card
+ORD-10948,2025-02-18,West,Mumbai,Furniture,Lamp,1,1372.4,0.05,1303.78,358.01,Cash
+ORD-10443,2025-02-18,South,Chennai,Furniture,Lamp,2,1298.46,0.0,2596.92,822.69,Cash
+ORD-10414,2025-02-18,Central,Raipur,Home & Kitchen,Mixer,4,2499.32,0.15,8497.69,2106.63,Debit Card
+ORD-10604,2025-02-19,East,Patna,Clothing,Jeans,3,1774.3,0.05,5056.75,1906.69,Credit Card
+ORD-10823,2025-02-19,West,Pune,Furniture,Desk,3,9288.9,0.1,25080.03,7692.21,UPI
+ORD-10721,2025-02-20,North,Lucknow,Home & Kitchen,Cookware Set,5,3408.77,0.1,15339.46,5604.86,Credit Card
+ORD-10682,2025-02-20,South,Chennai,Home & Kitchen,Bedsheet,1,1257.15,0.2,1005.72,415.11,Credit Card
+ORD-11090,2025-02-21,North,Delhi,Electronics,Mouse,3,702.24,0.0,2106.72,404.81,Debit Card
+ORD-10118,2025-02-21,South,Chennai,Clothing,Shoes,6,2601.59,0.05,14829.06,4941.28,Credit Card
+ORD-10462,2025-02-21,North,Chandigarh,Home & Kitchen,Cookware Set,5,3524.68,0.1,15861.06,5086.67,Credit Card
+ORD-10620,2025-02-21,South,Bengaluru,Clothing,Jeans,5,1746.1,0.1,7857.45,2108.94,UPI
+ORD-10306,2025-02-21,East,Patna,Electronics,Keyboard,1,1299.85,0.1,1169.87,465.2,Cash
+ORD-10100,2025-02-21,South,Chennai,Furniture,Desk,1,7049.85,0.0,7049.85,1737.45,Credit Card
+ORD-10769,2025-02-21,West,Mumbai,Furniture,Lamp,6,1604.63,0.1,8665.0,2517.92,Cash
+ORD-10241,2025-02-21,East,Bhubaneswar,Electronics,Keyboard,7,1298.7,0.0,9090.9,3614.0,Cash
+ORD-11187,2025-02-21,North,Lucknow,Furniture,Lamp,3,1393.27,0.05,3970.82,892.46,Credit Card
+ORD-10329,2025-02-21,South,Hyderabad,Electronics,Mouse,7,642.61,0.05,4273.36,839.72,UPI
+ORD-10834,2025-02-22,East,Guwahati,Electronics,Keyboard,5,1257.26,0.05,5971.98,1781.69,UPI
+ORD-10924,2025-02-22,Central,Bhopal,Electronics,Headphones,2,1753.8,0.15,2981.46,737.24,Net Banking
+ORD-11063,2025-02-22,East,Bhubaneswar,Home & Kitchen,Mixer,6,2834.69,0.0,17008.14,3726.37,UPI
+ORD-10528,2025-02-22,Central,Bhopal,Electronics,Monitor,2,8309.88,0.1,14957.78,3375.99,Credit Card
+ORD-10408,2025-02-22,Central,Raipur,Clothing,Shoes,6,2210.85,0.0,13265.1,2416.8,Cash
+ORD-10256,2025-02-22,South,Bengaluru,Home & Kitchen,Bedsheet,2,1535.61,0.0,3071.22,853.46,Debit Card
+ORD-10752,2025-02-23,West,Pune,Clothing,Jacket,7,3355.33,0.0,23487.31,6223.13,Debit Card
+ORD-10975,2025-02-23,West,Mumbai,Electronics,Keyboard,2,1098.33,0.0,2196.66,660.89,Debit Card
+ORD-10522,2025-02-23,South,Kochi,Electronics,Headphones,5,1732.11,0.0,8660.55,3249.26,Credit Card
+ORD-10457,2025-02-24,North,Chandigarh,Electronics,Headphones,1,1917.94,0.1,1726.15,402.53,Credit Card
+ORD-11104,2025-02-24,North,Lucknow,Electronics,Monitor,6,10792.84,0.0,64757.04,16328.59,Credit Card
+ORD-10938,2025-02-24,North,Jaipur,Clothing,T-Shirt,3,726.84,0.15,1853.44,363.99,Credit Card
+ORD-10390,2025-02-25,North,Lucknow,Clothing,Shoes,2,2558.78,0.15,4349.93,1298.22,UPI
+ORD-10182,2025-02-25,South,Kochi,Clothing,T-Shirt,5,665.04,0.05,3158.94,579.51,Net Banking
+ORD-10273,2025-02-25,West,Surat,Electronics,Keyboard,5,1391.08,0.1,6259.86,1664.15,Credit Card
+ORD-10357,2025-02-25,North,Jaipur,Home & Kitchen,Bedsheet,1,1211.93,0.0,1211.93,395.49,UPI
+ORD-10533,2025-02-26,Central,Bhopal,Clothing,T-Shirt,3,766.27,0.15,1953.99,389.06,UPI
+ORD-10536,2025-02-26,South,Kochi,Clothing,Shoes,4,2655.8,0.15,9029.72,3396.11,UPI
+ORD-10058,2025-02-26,South,Chennai,Electronics,Keyboard,3,1071.1,0.0,3213.3,861.97,Credit Card
+ORD-10961,2025-02-26,South,Chennai,Electronics,Headphones,4,2082.56,0.1,7497.22,2520.38,Net Banking
+ORD-11046,2025-02-26,West,Mumbai,Home & Kitchen,Bedsheet,4,1619.55,0.05,6154.29,1622.34,Credit Card
+ORD-10884,2025-02-26,North,Delhi,Clothing,Jeans,3,1919.28,0.1,5182.06,1613.04,Debit Card
+ORD-10937,2025-02-27,North,Lucknow,Clothing,Shoes,7,2848.59,0.15,16949.11,3235.82,UPI
+ORD-10847,2025-02-27,South,Chennai,Electronics,Headphones,1,2123.7,0.05,2017.51,834.57,Credit Card
+ORD-10750,2025-02-27,West,Surat,Furniture,Bookshelf,1,4874.7,0.0,4874.7,1930.26,Cash
+ORD-10287,2025-02-28,East,Kolkata,Clothing,Jeans,4,1615.63,0.1,5816.27,2118.21,Debit Card
+ORD-10178,2025-02-28,East,Patna,Electronics,Monitor,2,8558.68,0.2,13693.89,5201.38,Debit Card
+ORD-10083,2025-02-28,South,Chennai,Clothing,Jacket,6,3108.51,0.0,18651.06,6900.69,Debit Card
+ORD-11076,2025-03-01,North,Chandigarh,Furniture,Desk,6,8407.19,0.05,47920.98,12654.11,Net Banking
+ORD-10467,2025-03-02,Central,Nagpur,Furniture,Bookshelf,2,4019.24,0.1,7234.63,2591.64,Debit Card
+ORD-10187,2025-03-02,North,Chandigarh,Electronics,Mouse,4,647.89,0.05,2461.98,991.61,Cash
+ORD-10041,2025-03-02,South,Kochi,Clothing,Jeans,5,1807.78,0.0,9038.9,2978.05,Credit Card
+ORD-10623,2025-03-02,West,Surat,Electronics,Headphones,4,1674.33,0.05,6362.45,1580.98,UPI
+ORD-10350,2025-03-02,East,Guwahati,Clothing,Jeans,2,1803.82,0.1,3246.88,647.82,UPI
+ORD-11078,2025-03-02,South,Chennai,Electronics,Keyboard,3,1132.22,0.05,3226.83,886.87,Credit Card
+ORD-10532,2025-03-02,Central,Indore,Home & Kitchen,Bedsheet,6,1570.8,0.1,8482.32,2303.38,UPI
+ORD-10168,2025-03-02,East,Guwahati,Clothing,Shoes,1,2751.32,0.15,2338.62,623.87,Credit Card
+ORD-10703,2025-03-03,South,Bengaluru,Home & Kitchen,Mixer,5,2558.09,0.0,12790.45,3621.66,Credit Card
+ORD-10685,2025-03-03,East,Patna,Home & Kitchen,Cookware Set,2,3422.77,0.2,5476.43,1690.62,Credit Card
+ORD-10704,2025-03-04,South,Hyderabad,Furniture,Office Chair,4,5186.29,0.2,16596.13,5750.18,UPI
+ORD-10262,2025-03-04,North,Lucknow,Clothing,Jacket,2,3594.58,0.1,6470.24,1807.25,UPI
+ORD-11193,2025-03-04,Central,Bhopal,Clothing,Shoes,7,2830.58,0.05,18823.36,7192.51,UPI
+ORD-10411,2025-03-05,Central,Raipur,Furniture,Desk,6,7881.09,0.1,42557.89,13458.49,Cash
+ORD-10259,2025-03-05,East,Bhubaneswar,Electronics,Monitor,7,10996.65,0.1,69278.9,12892.69,Credit Card
+ORD-10544,2025-03-05,West,Pune,Electronics,Monitor,5,9543.24,0.1,42944.58,8562.58,UPI
+ORD-11032,2025-03-05,South,Chennai,Home & Kitchen,Water Bottle,5,478.76,0.1,2154.42,740.66,UPI
+ORD-10908,2025-03-05,Central,Nagpur,Clothing,Shoes,5,2312.27,0.1,10405.22,2579.85,Credit Card
+ORD-11174,2025-03-06,South,Kochi,Clothing,Shoes,1,3024.11,0.05,2872.9,611.28,Cash
+ORD-10661,2025-03-06,East,Kolkata,Clothing,T-Shirt,7,618.78,0.05,4114.89,1291.47,UPI
+ORD-10761,2025-03-06,East,Patna,Electronics,Keyboard,1,1139.73,0.1,1025.76,389.14,Cash
+ORD-10230,2025-03-06,South,Hyderabad,Furniture,Office Chair,1,5978.28,0.05,5679.37,2172.3,UPI
+ORD-10251,2025-03-07,Central,Bhopal,Home & Kitchen,Mixer,6,2886.6,0.05,16453.62,3769.09,Credit Card
+ORD-10392,2025-03-07,East,Patna,Electronics,Mouse,7,625.46,0.15,3721.49,1422.26,UPI
+ORD-10349,2025-03-07,West,Mumbai,Electronics,Monitor,3,10067.42,0.05,28692.15,5686.0,Debit Card
+ORD-11106,2025-03-08,South,Bengaluru,Home & Kitchen,Water Bottle,3,441.94,0.1,1193.24,454.28,Credit Card
+ORD-10912,2025-03-08,Central,Raipur,Home & Kitchen,Mixer,1,3275.18,0.2,2620.14,927.9,Debit Card
+ORD-10635,2025-03-08,East,Kolkata,Clothing,Shoes,1,2339.34,0.05,2222.37,721.14,UPI
+ORD-10023,2025-03-08,Central,Indore,Electronics,Monitor,6,10991.76,0.0,65950.56,20406.11,Debit Card
+ORD-10469,2025-03-08,South,Bengaluru,Home & Kitchen,Mixer,2,2766.77,0.1,4980.19,998.51,Debit Card
+ORD-10564,2025-03-08,North,Jaipur,Home & Kitchen,Mixer,5,2708.5,0.0,13542.5,2502.61,UPI
+ORD-10253,2025-03-10,North,Jaipur,Clothing,Jacket,6,3162.01,0.05,18023.46,5314.28,Credit Card
+ORD-10072,2025-03-11,West,Mumbai,Home & Kitchen,Bedsheet,4,1193.47,0.05,4535.19,1036.73,Cash
+ORD-11178,2025-03-11,East,Kolkata,Electronics,Monitor,3,8536.98,0.1,23049.85,5372.69,Credit Card
+ORD-11115,2025-03-12,Central,Raipur,Home & Kitchen,Bedsheet,4,1268.29,0.1,4565.84,1003.43,Net Banking
+ORD-10523,2025-03-12,North,Delhi,Electronics,Mouse,6,652.28,0.2,3130.94,1105.34,Net Banking
+ORD-10888,2025-03-12,Central,Indore,Electronics,Mouse,5,625.02,0.0,3125.1,936.18,UPI
+ORD-11113,2025-03-12,East,Guwahati,Furniture,Office Chair,1,5732.66,0.05,5446.03,1547.63,Debit Card
+ORD-10543,2025-03-13,North,Delhi,Furniture,Desk,5,8797.2,0.0,43986.0,10257.86,Cash
+ORD-10398,2025-03-13,South,Kochi,Electronics,Mouse,1,750.35,0.1,675.32,250.79,Debit Card
+ORD-10052,2025-03-13,South,Hyderabad,Furniture,Bookshelf,4,4313.68,0.05,16391.98,6366.3,UPI
+ORD-10993,2025-03-13,East,Patna,Furniture,Bookshelf,4,3645.73,0.0,14582.92,6099.73,Cash
+ORD-10838,2025-03-14,North,Chandigarh,Electronics,Monitor,2,10316.91,0.0,20633.82,5912.97,Cash
+ORD-10426,2025-03-14,East,Bhubaneswar,Home & Kitchen,Cookware Set,3,3835.8,0.0,11507.4,2718.31,Cash
+ORD-10102,2025-03-14,North,Lucknow,Electronics,Monitor,5,9305.44,0.2,37221.76,10461.0,UPI
+ORD-10009,2025-03-15,West,Ahmedabad,Electronics,Mouse,5,637.64,0.0,3188.2,660.68,UPI
+ORD-10339,2025-03-15,South,Hyderabad,Electronics,Keyboard,2,1092.59,0.05,2075.92,547.64,UPI
+ORD-10664,2025-03-15,Central,Indore,Furniture,Desk,7,8016.41,0.1,50503.38,15037.2,UPI
+ORD-10872,2025-03-15,East,Patna,Clothing,T-Shirt,5,649.08,0.1,2920.86,540.31,UPI
+ORD-11085,2025-03-15,East,Patna,Home & Kitchen,Water Bottle,2,508.73,0.0,1017.46,201.56,Net Banking
+ORD-10224,2025-03-15,East,Bhubaneswar,Furniture,Desk,6,9121.65,0.0,54729.9,11247.08,Credit Card
+ORD-10653,2025-03-15,West,Pune,Clothing,Jacket,4,3508.07,0.0,14032.28,4776.1,Debit Card
+ORD-10735,2025-03-18,North,Chandigarh,Furniture,Lamp,2,1591.97,0.15,2706.35,554.08,Debit Card
+ORD-11072,2025-03-18,Central,Nagpur,Furniture,Bookshelf,2,3845.88,0.0,7691.76,1848.4,Debit Card
+ORD-10142,2025-03-20,Central,Bhopal,Electronics,Monitor,2,8686.91,0.0,17373.82,3338.72,Credit Card
+ORD-10903,2025-03-21,North,Jaipur,Home & Kitchen,Water Bottle,7,479.54,0.0,3356.78,930.85,Debit Card
+ORD-10964,2025-03-21,East,Kolkata,Home & Kitchen,Cookware Set,2,3337.76,0.1,6007.97,2033.36,Credit Card
+ORD-10363,2025-03-23,South,Kochi,Clothing,Jacket,4,2780.0,0.15,9452.0,3115.67,UPI
+ORD-10078,2025-03-24,South,Kochi,Furniture,Bookshelf,3,4723.32,0.15,12044.47,3854.23,UPI
+ORD-10976,2025-03-24,East,Kolkata,Home & Kitchen,Mixer,4,2933.83,0.2,9388.26,2067.28,Debit Card
+ORD-10032,2025-03-24,East,Bhubaneswar,Clothing,Jacket,2,2773.35,0.1,4992.03,1743.51,Debit Card
+ORD-10412,2025-03-25,East,Patna,Home & Kitchen,Bedsheet,3,1394.27,0.1,3764.53,823.69,Credit Card
+ORD-10567,2025-03-25,North,Delhi,Home & Kitchen,Cookware Set,1,3737.97,0.15,3177.27,1306.12,Credit Card
+ORD-10626,2025-03-26,East,Kolkata,Furniture,Desk,4,8943.37,0.2,28618.78,5764.99,UPI
+ORD-10326,2025-03-26,Central,Indore,Electronics,Headphones,2,1844.25,0.0,3688.5,1405.88,UPI
+ORD-10486,2025-03-26,South,Chennai,Electronics,Headphones,6,1731.76,0.0,10390.56,2578.27,UPI
+ORD-11112,2025-03-26,North,Jaipur,Furniture,Lamp,3,1520.86,0.1,4106.32,1617.9,UPI
+ORD-10637,2025-03-27,East,Guwahati,Electronics,Monitor,4,8936.14,0.1,32170.1,9267.82,Debit Card
+ORD-10148,2025-03-27,East,Guwahati,Furniture,Desk,6,8495.55,0.1,45875.97,8444.99,Credit Card
+ORD-10566,2025-03-28,North,Chandigarh,Clothing,Jacket,4,2745.85,0.1,9885.06,1802.69,UPI
+ORD-10510,2025-03-28,South,Bengaluru,Clothing,Jeans,1,1541.53,0.05,1464.45,426.51,Credit Card
+ORD-10327,2025-03-28,South,Hyderabad,Furniture,Bookshelf,4,3877.45,0.0,15509.8,3010.02,UPI
+ORD-10719,2025-03-28,South,Bengaluru,Clothing,Jacket,1,3040.66,0.05,2888.63,1088.59,Credit Card
+ORD-10832,2025-03-29,South,Hyderabad,Home & Kitchen,Mixer,5,2695.3,0.1,12128.85,3145.31,Cash
+ORD-10097,2025-03-29,Central,Bhopal,Clothing,Jeans,4,1720.72,0.0,6882.88,2720.2,Cash
+ORD-10189,2025-03-29,Central,Raipur,Clothing,Jacket,2,3726.52,0.05,7080.39,2463.51,Credit Card
+ORD-10593,2025-03-29,East,Bhubaneswar,Electronics,Headphones,4,1896.57,0.15,6448.34,2536.82,UPI
+ORD-10854,2025-03-29,North,Chandigarh,Clothing,Jacket,2,3177.38,0.1,5719.28,1793.24,Debit Card
+ORD-11047,2025-03-29,Central,Nagpur,Clothing,Shoes,1,2376.26,0.0,2376.26,746.88,UPI
+ORD-10384,2025-03-29,East,Kolkata,Electronics,Headphones,1,1643.29,0.1,1478.96,398.09,Credit Card
+ORD-11124,2025-03-30,East,Guwahati,Clothing,Jacket,3,3409.83,0.1,9206.54,3005.63,Credit Card
+ORD-10857,2025-03-31,East,Guwahati,Home & Kitchen,Cookware Set,7,3378.19,0.0,23647.33,8414.39,UPI
+ORD-11013,2025-03-31,West,Pune,Home & Kitchen,Mixer,6,3002.06,0.05,17111.74,5673.06,UPI
+ORD-10315,2025-03-31,East,Guwahati,Home & Kitchen,Water Bottle,3,455.63,0.0,1366.89,378.62,UPI
+ORD-10119,2025-03-31,North,Lucknow,Electronics,Headphones,4,1794.97,0.2,5743.9,1568.47,UPI
+ORD-11107,2025-03-31,South,Kochi,Furniture,Bookshelf,4,4277.77,0.1,15399.97,5947.32,UPI
+ORD-10989,2025-03-31,North,Jaipur,Clothing,Shoes,7,2226.9,0.0,15588.3,5230.94,Credit Card
+ORD-10831,2025-03-31,East,Bhubaneswar,Clothing,T-Shirt,4,813.71,0.1,2929.36,1119.61,Credit Card
+ORD-10508,2025-04-01,North,Chandigarh,Electronics,Keyboard,4,1193.46,0.05,4535.15,1272.52,UPI
+ORD-10925,2025-04-01,South,Hyderabad,Clothing,Jeans,1,1658.93,0.05,1575.98,461.51,Cash
+ORD-10617,2025-04-02,North,Jaipur,Home & Kitchen,Cookware Set,7,3916.21,0.1,24672.12,6407.31,Net Banking
+ORD-10483,2025-04-02,East,Kolkata,Electronics,Headphones,7,1612.8,0.05,10725.12,2826.76,UPI
+ORD-10568,2025-04-02,Central,Nagpur,Furniture,Bookshelf,1,3795.57,0.05,3605.79,780.0,UPI
+ORD-10696,2025-04-03,South,Bengaluru,Home & Kitchen,Bedsheet,4,1429.49,0.0,5717.96,1533.46,UPI
+ORD-10919,2025-04-03,South,Hyderabad,Electronics,Monitor,5,10895.54,0.0,54477.7,19887.41,UPI
+ORD-10933,2025-04-04,South,Chennai,Home & Kitchen,Cookware Set,7,3504.97,0.15,20854.57,7234.39,Credit Card
+ORD-10346,2025-04-04,Central,Bhopal,Home & Kitchen,Water Bottle,2,430.94,0.0,861.88,280.65,Debit Card
+ORD-11179,2025-04-05,West,Surat,Clothing,Shoes,6,3047.86,0.05,17372.8,6671.4,UPI
+ORD-10380,2025-04-06,Central,Nagpur,Electronics,Keyboard,2,1060.17,0.05,2014.32,572.72,UPI
+ORD-10211,2025-04-06,West,Pune,Furniture,Lamp,1,1698.46,0.05,1613.54,472.16,Net Banking
+ORD-10209,2025-04-07,North,Delhi,Furniture,Lamp,1,1300.6,0.2,1040.48,370.62,Credit Card
+ORD-10292,2025-04-08,West,Mumbai,Home & Kitchen,Mixer,3,3042.16,0.15,7757.51,2187.86,Cash
+ORD-10206,2025-04-08,North,Delhi,Home & Kitchen,Bedsheet,3,1467.83,0.15,3742.97,1316.2,Cash
+ORD-10618,2025-04-08,North,Delhi,Furniture,Desk,5,7528.01,0.15,31994.04,9794.92,UPI
+ORD-10744,2025-04-09,West,Ahmedabad,Clothing,Jacket,6,3257.25,0.1,17589.15,4410.24,Cash
+ORD-11011,2025-04-09,East,Guwahati,Electronics,Mouse,6,638.64,0.05,3640.25,1067.09,UPI
+ORD-11123,2025-04-09,East,Guwahati,Electronics,Headphones,3,2060.22,0.1,5562.59,1600.12,Net Banking
+ORD-10890,2025-04-09,East,Patna,Clothing,T-Shirt,3,598.46,0.15,1526.07,413.88,Debit Card
+ORD-10509,2025-04-09,East,Bhubaneswar,Electronics,Mouse,5,596.98,0.1,2686.41,947.62,Cash
+ORD-10779,2025-04-09,Central,Indore,Electronics,Keyboard,3,1218.84,0.05,3473.69,1004.56,Cash
+ORD-10216,2025-04-10,North,Lucknow,Clothing,Jacket,5,3080.66,0.0,15403.3,4550.13,Credit Card
+ORD-10143,2025-04-11,North,Delhi,Clothing,Shoes,5,2360.55,0.15,10032.34,3576.22,Net Banking
+ORD-10281,2025-04-11,Central,Raipur,Clothing,Jacket,1,3265.5,0.1,2938.95,955.0,UPI
+ORD-10505,2025-04-11,East,Patna,Home & Kitchen,Bedsheet,5,1479.59,0.05,7028.05,2091.0,Credit Card
+ORD-10950,2025-04-12,West,Surat,Furniture,Lamp,5,1710.15,0.0,8550.75,1976.75,Debit Card
+ORD-10111,2025-04-12,North,Jaipur,Home & Kitchen,Mixer,2,3127.49,0.2,5003.98,2004.71,Debit Card
+ORD-10039,2025-04-12,West,Mumbai,Home & Kitchen,Bedsheet,4,1284.43,0.1,4623.95,1916.38,Net Banking
+ORD-10413,2025-04-12,East,Patna,Clothing,Jacket,2,3507.92,0.0,7015.84,2107.49,Credit Card
+ORD-11192,2025-04-12,Central,Nagpur,Furniture,Office Chair,3,4926.06,0.0,14778.18,5962.28,Debit Card
+ORD-11028,2025-04-13,Central,Raipur,Clothing,T-Shirt,1,635.85,0.05,604.06,161.67,Debit Card
+ORD-10152,2025-04-13,East,Kolkata,Furniture,Lamp,2,1355.16,0.1,2439.29,566.17,UPI
+ORD-10314,2025-04-13,West,Surat,Clothing,T-Shirt,2,790.56,0.1,1423.01,383.61,UPI
+ORD-10399,2025-04-13,Central,Indore,Home & Kitchen,Water Bottle,4,422.37,0.0,1689.48,426.3,Net Banking
+ORD-10299,2025-04-14,South,Chennai,Clothing,T-Shirt,2,713.07,0.2,1140.91,374.77,Cash
+ORD-10573,2025-04-14,South,Kochi,Furniture,Bookshelf,7,3871.87,0.0,27103.09,5052.52,Cash
+ORD-10534,2025-04-14,West,Pune,Electronics,Mouse,7,732.73,0.0,5129.11,2131.78,UPI
+ORD-10814,2025-04-14,Central,Nagpur,Home & Kitchen,Bedsheet,7,1250.83,0.15,7442.44,1688.85,Debit Card
+ORD-10450,2025-04-15,Central,Raipur,Electronics,Monitor,1,8859.29,0.15,7530.4,2603.28,UPI
+ORD-10481,2025-04-16,South,Hyderabad,Electronics,Keyboard,1,1128.44,0.05,1072.02,427.0,Credit Card
+ORD-10096,2025-04-16,Central,Nagpur,Electronics,Mouse,6,659.46,0.05,3758.92,702.87,Credit Card
+ORD-10855,2025-04-16,East,Guwahati,Home & Kitchen,Bedsheet,3,1468.01,0.1,3963.63,1495.35,Credit Card
+ORD-10841,2025-04-16,West,Surat,Furniture,Lamp,7,1638.79,0.2,9177.22,1897.47,UPI
+ORD-10495,2025-04-16,North,Lucknow,Home & Kitchen,Cookware Set,4,3787.73,0.0,15150.92,4232.06,UPI
+ORD-10660,2025-04-16,West,Pune,Furniture,Lamp,5,1460.68,0.0,7303.4,2554.12,UPI
+ORD-11114,2025-04-17,North,Chandigarh,Furniture,Desk,1,6960.68,0.1,6264.61,1808.23,Debit Card
+ORD-10342,2025-04-17,Central,Raipur,Electronics,Monitor,2,10554.36,0.15,17942.41,6202.86,Credit Card
+ORD-10154,2025-04-18,North,Delhi,Clothing,Jacket,5,3544.57,0.2,14178.28,3476.37,Credit Card
+ORD-10796,2025-04-18,Central,Indore,Clothing,Jacket,6,3085.06,0.1,16659.32,3074.72,Credit Card
+ORD-10271,2025-04-18,Central,Bhopal,Furniture,Lamp,2,1732.03,0.15,2944.45,867.69,Credit Card
+ORD-10419,2025-04-19,West,Surat,Electronics,Headphones,3,1817.72,0.0,5453.16,2268.74,Credit Card
+ORD-10638,2025-04-19,East,Kolkata,Electronics,Headphones,6,1709.42,0.0,10256.52,2038.37,Credit Card
+ORD-10263,2025-04-20,Central,Raipur,Home & Kitchen,Water Bottle,1,481.16,0.05,457.1,109.03,Net Banking
+ORD-10442,2025-04-20,South,Chennai,Clothing,Shoes,3,2243.39,0.1,6057.15,2409.89,Credit Card
+ORD-10353,2025-04-20,South,Chennai,Furniture,Desk,7,7280.33,0.1,45866.08,14327.19,UPI
+ORD-10971,2025-04-20,Central,Bhopal,Electronics,Keyboard,1,1312.37,0.15,1115.51,228.04,Credit Card
+ORD-10928,2025-04-20,Central,Raipur,Furniture,Desk,5,9009.55,0.15,38290.59,9868.4,UPI
+ORD-10190,2025-04-21,West,Mumbai,Electronics,Keyboard,6,1159.48,0.1,6261.19,2601.99,Credit Card
+ORD-10802,2025-04-21,North,Lucknow,Electronics,Keyboard,2,1032.8,0.1,1859.04,610.37,Credit Card
+ORD-10307,2025-04-21,East,Bhubaneswar,Clothing,T-Shirt,7,775.82,0.0,5430.74,2037.62,Credit Card
+ORD-10136,2025-04-21,South,Kochi,Electronics,Keyboard,7,1144.28,0.0,8009.96,3112.56,Credit Card
+ORD-10952,2025-04-22,South,Bengaluru,Clothing,Shoes,3,2968.47,0.15,7569.6,2186.07,UPI
+ORD-11105,2025-04-22,West,Mumbai,Furniture,Lamp,3,1591.72,0.0,4775.16,1335.61,UPI
+ORD-10226,2025-04-22,West,Surat,Furniture,Bookshelf,4,3925.82,0.2,12562.62,2910.34,Net Banking
+ORD-11155,2025-04-22,Central,Bhopal,Clothing,Shoes,2,2731.85,0.15,4644.14,985.84,UPI
+ORD-11186,2025-04-23,East,Bhubaneswar,Electronics,Headphones,4,1719.75,0.0,6879.0,2577.62,Net Banking
+ORD-10239,2025-04-23,West,Ahmedabad,Clothing,Shoes,1,2955.91,0.1,2660.32,726.31,Debit Card
+ORD-11060,2025-04-24,North,Delhi,Electronics,Keyboard,5,1322.51,0.1,5951.3,2026.74,Debit Card
+ORD-10333,2025-04-24,West,Ahmedabad,Clothing,T-Shirt,2,730.86,0.05,1388.63,350.84,Credit Card
+ORD-10526,2025-04-24,Central,Nagpur,Furniture,Office Chair,7,5199.72,0.1,32758.24,13700.69,UPI
+ORD-10400,2025-04-24,West,Surat,Clothing,T-Shirt,7,612.27,0.0,4285.89,1088.32,Debit Card
+ORD-10088,2025-04-25,South,Kochi,Clothing,Jeans,1,1863.37,0.05,1770.2,628.48,Credit Card
+ORD-11014,2025-04-25,North,Delhi,Furniture,Desk,7,7452.93,0.1,46953.46,16139.54,Cash
+ORD-10447,2025-04-25,West,Surat,Furniture,Lamp,6,1670.68,0.2,8019.26,2889.01,Debit Card
+ORD-11034,2025-04-25,East,Patna,Electronics,Monitor,3,9967.35,0.05,28406.95,10153.31,Debit Card
+ORD-10749,2025-04-25,Central,Indore,Clothing,Shoes,7,2380.26,0.05,15828.73,5383.7,UPI
+ORD-10748,2025-04-25,East,Bhubaneswar,Clothing,Shoes,7,2495.6,0.1,15722.28,4530.03,UPI
+ORD-11177,2025-04-26,East,Bhubaneswar,Clothing,T-Shirt,6,613.85,0.1,3314.79,810.51,UPI
+ORD-10968,2025-04-26,Central,Nagpur,Electronics,Mouse,1,667.52,0.15,567.39,163.63,UPI
+ORD-10799,2025-04-26,North,Chandigarh,Electronics,Monitor,5,9990.33,0.15,42458.9,16446.14,UPI
+ORD-10368,2025-04-26,Central,Raipur,Home & Kitchen,Water Bottle,5,488.05,0.2,1952.2,502.26,UPI
+ORD-10988,2025-04-26,North,Chandigarh,Clothing,Jacket,5,2782.69,0.1,12522.11,3106.47,Credit Card
+ORD-10309,2025-04-26,Central,Raipur,Clothing,Shoes,4,2660.53,0.1,9577.91,1909.97,UPI
+ORD-10338,2025-04-26,West,Surat,Home & Kitchen,Bedsheet,5,1236.55,0.1,5564.48,1993.66,Credit Card
+ORD-10525,2025-04-27,East,Guwahati,Clothing,Shoes,4,2620.56,0.15,8909.9,1897.85,UPI
+ORD-10554,2025-04-27,Central,Bhopal,Clothing,Jeans,1,1824.42,0.1,1641.98,478.28,UPI
+ORD-10403,2025-04-27,East,Patna,Electronics,Keyboard,4,1331.57,0.0,5326.28,1150.11,Cash
+ORD-10321,2025-04-28,North,Jaipur,Furniture,Lamp,4,1396.45,0.0,5585.8,1558.01,UPI
+ORD-10167,2025-04-28,South,Bengaluru,Electronics,Headphones,2,1572.35,0.2,2515.76,1011.9,UPI
+ORD-10607,2025-04-28,West,Pune,Furniture,Desk,2,7595.86,0.0,15191.72,3989.05,UPI
+ORD-10595,2025-04-28,East,Patna,Home & Kitchen,Mixer,3,2845.47,0.2,6829.13,2036.74,Credit Card
+ORD-10066,2025-04-29,South,Bengaluru,Home & Kitchen,Water Bottle,6,463.0,0.1,2500.2,478.28,Debit Card
+ORD-11095,2025-04-30,West,Pune,Clothing,Shoes,4,2281.64,0.15,7757.58,1508.72,Debit Card
+ORD-10632,2025-04-30,West,Pune,Clothing,Jeans,7,2076.17,0.15,12353.21,2581.98,Debit Card
+ORD-10646,2025-04-30,North,Lucknow,Clothing,Shoes,6,2256.14,0.1,12183.16,3296.38,UPI
+ORD-10077,2025-05-01,North,Lucknow,Clothing,T-Shirt,1,668.53,0.05,635.1,202.0,UPI
+ORD-11145,2025-05-01,West,Mumbai,Electronics,Keyboard,2,1308.79,0.1,2355.82,949.98,UPI
+ORD-10254,2025-05-01,East,Bhubaneswar,Furniture,Desk,6,7763.72,0.0,46582.32,9814.66,Debit Card
+ORD-10487,2025-05-02,Central,Raipur,Electronics,Mouse,3,592.0,0.05,1687.2,646.89,UPI
+ORD-11030,2025-05-02,West,Ahmedabad,Electronics,Keyboard,6,1329.29,0.05,7576.95,1463.72,UPI
+ORD-10294,2025-05-02,North,Chandigarh,Home & Kitchen,Cookware Set,3,3498.07,0.2,8395.37,2731.33,Credit Card
+ORD-10738,2025-05-02,North,Lucknow,Electronics,Headphones,2,1972.32,0.2,3155.71,969.44,Credit Card
+ORD-11069,2025-05-02,West,Surat,Electronics,Headphones,4,2117.51,0.0,8470.04,2306.7,UPI
+ORD-10371,2025-05-03,South,Hyderabad,Electronics,Headphones,2,1945.75,0.1,3502.35,1144.8,Credit Card
+ORD-10169,2025-05-03,Central,Indore,Furniture,Bookshelf,5,4218.17,0.0,21090.85,4826.07,UPI
+ORD-10199,2025-05-04,North,Lucknow,Clothing,Jeans,5,1619.46,0.0,8097.3,2090.67,UPI
+ORD-11176,2025-05-04,East,Guwahati,Clothing,Shoes,4,2363.26,0.2,7562.43,3059.71,Credit Card
+ORD-10627,2025-05-04,West,Pune,Electronics,Keyboard,2,1151.79,0.1,2073.22,776.39,Net Banking
+ORD-11142,2025-05-04,South,Hyderabad,Furniture,Desk,7,8184.84,0.0,57293.88,12079.67,Credit Card
+ORD-11160,2025-05-05,North,Delhi,Electronics,Monitor,5,8686.43,0.0,43432.15,12702.93,UPI
+ORD-10991,2025-05-06,West,Pune,Electronics,Headphones,2,1557.05,0.05,2958.39,559.82,Credit Card
+ORD-10197,2025-05-06,North,Delhi,Furniture,Bookshelf,7,3874.34,0.05,25764.36,4992.71,Debit Card
+ORD-10139,2025-05-07,West,Pune,Electronics,Headphones,5,1823.62,0.05,8662.19,2456.94,Credit Card
+ORD-10268,2025-05-07,South,Kochi,Furniture,Desk,6,8709.57,0.1,47031.68,15596.84,UPI
+ORD-10979,2025-05-09,West,Pune,Furniture,Bookshelf,5,4247.96,0.0,21239.8,7319.24,Credit Card
+ORD-10044,2025-05-10,East,Bhubaneswar,Electronics,Keyboard,1,1399.9,0.1,1259.91,379.33,UPI
+ORD-10521,2025-05-11,West,Pune,Home & Kitchen,Bedsheet,1,1425.06,0.1,1282.55,457.61,Cash
+ORD-10998,2025-05-12,Central,Nagpur,Electronics,Keyboard,5,1083.55,0.15,4605.09,1321.34,UPI
+ORD-10765,2025-05-12,East,Bhubaneswar,Clothing,Jeans,7,1800.71,0.05,11974.72,4898.39,Credit Card
+ORD-10301,2025-05-13,Central,Indore,Clothing,Jacket,1,3577.79,0.1,3220.01,990.42,Cash
+ORD-10194,2025-05-13,East,Guwahati,Clothing,T-Shirt,6,804.26,0.2,3860.45,1111.51,UPI
+ORD-10746,2025-05-13,West,Mumbai,Furniture,Lamp,3,1448.61,0.05,4128.54,1044.42,Cash
+ORD-10053,2025-05-13,North,Lucknow,Furniture,Lamp,6,1355.97,0.1,7322.24,2710.31,UPI
+ORD-10063,2025-05-14,South,Chennai,Clothing,Jeans,3,1772.45,0.05,5051.48,1969.1,UPI
+ORD-10630,2025-05-14,West,Pune,Electronics,Headphones,5,1989.77,0.1,8953.97,2252.36,Credit Card
+ORD-10201,2025-05-14,South,Kochi,Furniture,Lamp,6,1597.14,0.0,9582.84,1989.18,Credit Card
+ORD-11138,2025-05-14,Central,Bhopal,Furniture,Lamp,4,1704.21,0.0,6816.84,2183.29,UPI
+ORD-11052,2025-05-14,East,Guwahati,Electronics,Keyboard,3,1076.2,0.0,3228.6,820.5,Debit Card
+ORD-10393,2025-05-15,West,Surat,Clothing,Jacket,6,3342.64,0.15,17047.46,5553.2,UPI
+ORD-10628,2025-05-15,South,Kochi,Electronics,Headphones,3,1948.04,0.05,5551.91,1538.32,UPI
+ORD-11151,2025-05-16,South,Kochi,Home & Kitchen,Cookware Set,7,3113.22,0.05,20702.91,7661.87,UPI
+ORD-11044,2025-05-16,West,Ahmedabad,Home & Kitchen,Water Bottle,3,524.28,0.0,1572.84,427.0,Cash
+ORD-10332,2025-05-16,South,Hyderabad,Electronics,Mouse,2,766.87,0.0,1533.74,584.89,Debit Card
+ORD-10022,2025-05-16,East,Guwahati,Home & Kitchen,Cookware Set,4,3275.7,0.05,12447.66,4503.61,Credit Card
+ORD-10909,2025-05-16,South,Chennai,Clothing,Jeans,1,2070.02,0.05,1966.52,743.01,Credit Card
+ORD-10068,2025-05-16,East,Patna,Home & Kitchen,Cookware Set,7,3487.75,0.2,19531.4,4200.11,UPI
+ORD-10576,2025-05-17,West,Pune,Home & Kitchen,Water Bottle,7,411.48,0.0,2880.36,1021.08,Credit Card
+ORD-10374,2025-05-17,North,Chandigarh,Home & Kitchen,Water Bottle,7,404.25,0.1,2546.78,852.78,UPI
+ORD-10498,2025-05-17,Central,Indore,Furniture,Desk,3,8725.28,0.05,24867.05,7220.54,Net Banking
+ORD-10770,2025-05-18,West,Pune,Clothing,Jeans,5,1555.38,0.05,7388.06,1418.45,Credit Card
+ORD-10913,2025-05-18,Central,Raipur,Clothing,Jeans,2,1562.4,0.0,3124.8,1269.1,UPI
+ORD-10379,2025-05-19,South,Kochi,Home & Kitchen,Cookware Set,5,3520.82,0.2,14083.28,4045.8,UPI
+ORD-10634,2025-05-19,Central,Raipur,Electronics,Mouse,6,684.41,0.0,4106.46,841.93,UPI
+ORD-10758,2025-05-20,Central,Bhopal,Home & Kitchen,Mixer,4,2507.85,0.15,8526.69,2629.89,Cash
+ORD-10188,2025-05-20,West,Mumbai,Electronics,Mouse,4,746.39,0.1,2687.0,1031.78,UPI
+ORD-11017,2025-05-21,West,Pune,Electronics,Keyboard,2,1037.93,0.1,1868.27,412.12,Debit Card
+ORD-11159,2025-05-21,East,Kolkata,Electronics,Headphones,5,1738.01,0.1,7821.04,3038.46,Cash
+ORD-10614,2025-05-21,Central,Indore,Furniture,Desk,4,8626.86,0.05,32782.07,12030.66,Credit Card
+ORD-10094,2025-05-22,West,Ahmedabad,Electronics,Headphones,4,1602.45,0.15,5448.33,1302.01,Cash
+ORD-11066,2025-05-22,North,Jaipur,Clothing,Jacket,3,3469.37,0.15,8846.89,2343.4,UPI
+ORD-10809,2025-05-23,Central,Indore,Electronics,Monitor,7,8844.1,0.15,52622.4,20353.47,UPI
+ORD-11173,2025-05-23,South,Bengaluru,Clothing,Shoes,6,2886.55,0.2,13855.44,2891.59,Cash
+ORD-11094,2025-05-24,North,Lucknow,Clothing,T-Shirt,5,753.89,0.0,3769.45,889.43,UPI
+ORD-10552,2025-05-24,West,Surat,Electronics,Monitor,5,9394.56,0.05,44624.16,15238.21,Net Banking
+ORD-10440,2025-05-26,North,Lucknow,Home & Kitchen,Cookware Set,6,3346.95,0.1,18073.53,6384.31,UPI
+ORD-11168,2025-05-26,West,Surat,Electronics,Headphones,2,1933.47,0.15,3286.9,847.42,UPI
+ORD-10027,2025-05-27,East,Guwahati,Clothing,Jeans,7,1744.75,0.15,10381.26,3566.84,Cash
+ORD-10957,2025-05-27,North,Chandigarh,Electronics,Mouse,4,763.55,0.1,2748.78,1102.22,Net Banking
+ORD-10585,2025-05-28,East,Bhubaneswar,Clothing,Shoes,1,2419.83,0.1,2177.85,468.05,Credit Card
+ORD-10942,2025-05-28,West,Ahmedabad,Electronics,Keyboard,4,1228.55,0.0,4914.2,1410.73,Credit Card
+ORD-10164,2025-05-29,West,Surat,Electronics,Headphones,3,1951.75,0.1,5269.73,1272.33,Credit Card
+ORD-10687,2025-05-29,West,Ahmedabad,Electronics,Keyboard,1,1308.82,0.05,1243.38,473.45,UPI
+ORD-11131,2025-05-29,South,Hyderabad,Clothing,Jeans,6,2100.25,0.05,11971.42,3412.64,Net Banking
+ORD-10065,2025-05-30,Central,Raipur,Electronics,Mouse,7,580.25,0.0,4061.75,1570.77,UPI
+ORD-10144,2025-05-30,West,Surat,Clothing,T-Shirt,7,649.34,0.0,4545.38,856.87,UPI
+ORD-10163,2025-05-30,East,Guwahati,Clothing,Shoes,6,2395.26,0.1,12934.4,3013.39,UPI
+ORD-10373,2025-05-30,East,Kolkata,Furniture,Lamp,1,1305.97,0.0,1305.97,518.62,UPI
+ORD-10962,2025-05-30,South,Chennai,Electronics,Keyboard,5,1103.77,0.15,4691.02,1563.6,Debit Card
+ORD-10907,2025-05-31,East,Bhubaneswar,Clothing,Jacket,7,3537.23,0.1,22284.55,5539.23,Debit Card
+ORD-10496,2025-05-31,North,Chandigarh,Electronics,Mouse,6,747.71,0.0,4486.26,1461.24,Debit Card
+ORD-10960,2025-05-31,West,Mumbai,Furniture,Bookshelf,5,4774.94,0.2,19099.76,5919.78,UPI
+ORD-10572,2025-06-01,South,Chennai,Furniture,Office Chair,1,5805.9,0.2,4644.72,851.0,Debit Card
+ORD-11191,2025-06-01,Central,Bhopal,Electronics,Monitor,1,11089.43,0.15,9426.02,1790.57,UPI
+ORD-11043,2025-06-01,Central,Raipur,Clothing,Jeans,4,1573.98,0.2,5036.74,1746.66,UPI
+ORD-10248,2025-06-01,East,Bhubaneswar,Clothing,Jeans,2,2021.1,0.0,4042.2,1282.13,Debit Card
+ORD-10275,2025-06-02,Central,Bhopal,Electronics,Monitor,3,9841.0,0.05,28046.85,7564.85,Net Banking
+ORD-10624,2025-06-02,West,Mumbai,Furniture,Office Chair,4,5102.72,0.0,20410.88,6757.88,UPI
+ORD-10972,2025-06-02,West,Surat,Home & Kitchen,Cookware Set,2,3595.64,0.0,7191.28,2465.79,Credit Card
+ORD-10425,2025-06-02,East,Guwahati,Furniture,Lamp,2,1344.52,0.05,2554.59,799.65,UPI
+ORD-10732,2025-06-02,South,Bengaluru,Electronics,Mouse,7,716.25,0.0,5013.75,2023.28,Cash
+ORD-10165,2025-06-02,North,Chandigarh,Furniture,Desk,1,7332.05,0.15,6232.24,1403.37,UPI
+ORD-11079,2025-06-02,Central,Nagpur,Electronics,Keyboard,1,1056.72,0.1,951.05,280.62,Credit Card
+ORD-10464,2025-06-02,Central,Raipur,Clothing,Jacket,1,3732.81,0.1,3359.53,820.54,Debit Card
+ORD-10929,2025-06-02,West,Mumbai,Furniture,Desk,1,6827.05,0.05,6485.7,2325.33,Credit Card
+ORD-11185,2025-06-03,Central,Nagpur,Electronics,Mouse,3,704.02,0.15,1795.25,648.56,Credit Card
+ORD-11059,2025-06-04,East,Guwahati,Home & Kitchen,Water Bottle,3,469.8,0.2,1127.52,278.8,Debit Card
+ORD-10777,2025-06-04,South,Kochi,Electronics,Headphones,7,2050.73,0.2,11484.09,4039.01,UPI
+ORD-10500,2025-06-05,East,Bhubaneswar,Electronics,Headphones,2,1881.1,0.1,3385.98,864.03,Net Banking
+ORD-10954,2025-06-06,East,Kolkata,Electronics,Mouse,7,704.77,0.15,4193.38,1366.29,Debit Card
+ORD-10547,2025-06-06,East,Patna,Electronics,Monitor,3,9264.0,0.0,27792.0,10751.47,UPI
+ORD-10473,2025-06-07,North,Lucknow,Clothing,Jeans,1,2053.45,0.1,1848.1,412.55,Credit Card
+ORD-10795,2025-06-07,South,Hyderabad,Home & Kitchen,Mixer,2,2899.15,0.05,5508.39,1559.26,Cash
+ORD-10238,2025-06-07,West,Surat,Clothing,Jeans,4,1802.28,0.0,7209.12,2055.45,UPI
+ORD-11153,2025-06-07,Central,Indore,Clothing,T-Shirt,3,754.12,0.1,2036.12,420.62,UPI
+ORD-10994,2025-06-07,East,Kolkata,Electronics,Monitor,5,10216.45,0.2,40865.8,14229.74,UPI
+ORD-10435,2025-06-08,South,Chennai,Clothing,Shoes,5,2235.92,0.15,9502.66,3588.68,UPI
+ORD-10091,2025-06-08,South,Bengaluru,Clothing,T-Shirt,4,751.97,0.0,3007.88,1191.73,UPI
+ORD-10407,2025-06-08,North,Lucknow,Furniture,Office Chair,1,5286.06,0.1,4757.45,1134.31,UPI
+ORD-10633,2025-06-08,South,Chennai,Clothing,Jacket,6,3060.14,0.1,16524.76,6839.14,UPI
+ORD-11100,2025-06-08,West,Pune,Clothing,T-Shirt,6,750.61,0.0,4503.66,1888.93,UPI
+ORD-10354,2025-06-08,East,Patna,Home & Kitchen,Bedsheet,4,1591.52,0.2,5092.86,1726.49,Debit Card
+ORD-10621,2025-06-08,South,Hyderabad,Electronics,Mouse,2,763.53,0.1,1374.35,313.13,Credit Card
+ORD-10005,2025-06-08,South,Kochi,Home & Kitchen,Water Bottle,2,504.65,0.0,1009.3,333.63,UPI
+ORD-10155,2025-06-08,North,Chandigarh,Clothing,Shoes,7,2913.99,0.1,18358.14,6442.14,UPI
+ORD-10756,2025-06-09,South,Bengaluru,Electronics,Headphones,4,2030.6,0.0,8122.4,1527.38,Credit Card
+ORD-11039,2025-06-09,South,Hyderabad,Electronics,Headphones,6,1942.36,0.0,11654.16,4773.55,UPI
+ORD-10082,2025-06-09,East,Kolkata,Home & Kitchen,Water Bottle,1,441.08,0.1,396.97,142.2,Debit Card
+ORD-10140,2025-06-09,West,Mumbai,Electronics,Mouse,5,722.6,0.15,3071.05,556.6,Cash
+ORD-10121,2025-06-10,North,Delhi,Electronics,Headphones,3,1567.62,0.0,4702.86,1333.46,Net Banking
+ORD-10298,2025-06-10,North,Lucknow,Home & Kitchen,Cookware Set,5,3152.28,0.1,14185.26,4986.48,Debit Card
+ORD-10004,2025-06-10,Central,Indore,Home & Kitchen,Cookware Set,7,4104.49,0.05,27294.86,6264.61,UPI
+ORD-10030,2025-06-11,North,Delhi,Electronics,Monitor,6,10247.85,0.0,61487.1,18338.51,Net Banking
+ORD-10285,2025-06-11,South,Kochi,Furniture,Desk,6,9157.86,0.1,49452.44,19293.45,UPI
+ORD-10935,2025-06-11,South,Chennai,Electronics,Monitor,5,10309.88,0.15,43816.99,17405.36,Cash
+ORD-10800,2025-06-11,East,Bhubaneswar,Electronics,Keyboard,1,1332.13,0.0,1332.13,412.44,Net Banking
+ORD-10186,2025-06-12,North,Jaipur,Clothing,T-Shirt,7,610.0,0.0,4270.0,1197.25,UPI
+ORD-10869,2025-06-12,South,Bengaluru,Home & Kitchen,Cookware Set,5,3503.23,0.1,15764.54,3262.46,Credit Card
+ORD-10047,2025-06-12,West,Mumbai,Clothing,Jacket,4,2987.44,0.0,11949.76,2575.6,Credit Card
+ORD-10689,2025-06-12,South,Bengaluru,Home & Kitchen,Mixer,4,2706.55,0.05,10284.89,3111.56,Cash
+ORD-10923,2025-06-12,North,Lucknow,Furniture,Office Chair,3,4929.76,0.1,13310.35,4291.35,UPI
+ORD-10267,2025-06-13,South,Bengaluru,Clothing,T-Shirt,2,764.56,0.15,1299.75,360.77,Credit Card
+ORD-11092,2025-06-13,South,Chennai,Clothing,Jacket,6,2782.45,0.2,13355.76,2421.35,UPI
+ORD-10219,2025-06-13,Central,Bhopal,Furniture,Desk,3,6866.54,0.0,20599.62,4911.03,Net Banking
+ORD-10883,2025-06-13,North,Jaipur,Furniture,Bookshelf,6,4329.44,0.05,24677.81,6083.14,Credit Card
+ORD-11184,2025-06-13,South,Bengaluru,Clothing,Shoes,1,2638.74,0.0,2638.74,1078.01,Credit Card
+ORD-10031,2025-06-14,South,Kochi,Electronics,Headphones,4,1877.28,0.0,7509.12,1536.72,Cash
+ORD-10214,2025-06-14,North,Delhi,Clothing,Shoes,2,2982.28,0.05,5666.33,2326.85,Credit Card
+ORD-10020,2025-06-14,West,Ahmedabad,Electronics,Keyboard,7,1101.98,0.05,7328.17,2384.66,Credit Card
+ORD-11057,2025-06-14,South,Bengaluru,Home & Kitchen,Mixer,4,2693.33,0.0,10773.32,3285.94,UPI
+ORD-10792,2025-06-15,West,Pune,Electronics,Headphones,2,1642.45,0.0,3284.9,1304.07,Debit Card
+ORD-10833,2025-06-15,South,Bengaluru,Electronics,Headphones,2,1764.63,0.05,3352.8,1298.37,Credit Card
+ORD-10506,2025-06-15,South,Kochi,Clothing,T-Shirt,1,758.84,0.15,645.01,210.46,Credit Card
+ORD-10871,2025-06-16,East,Guwahati,Electronics,Keyboard,2,1343.99,0.05,2553.58,901.25,UPI
+ORD-10205,2025-06-16,Central,Bhopal,Clothing,Jacket,2,3263.98,0.05,6201.56,1977.63,UPI
+ORD-10537,2025-06-16,West,Surat,Electronics,Monitor,4,10243.02,0.2,32777.66,11297.38,Credit Card
+ORD-10222,2025-06-16,Central,Bhopal,Home & Kitchen,Bedsheet,1,1493.18,0.0,1493.18,351.13,Cash
+ORD-10114,2025-06-17,West,Mumbai,Electronics,Mouse,2,731.54,0.0,1463.08,426.67,Net Banking
+ORD-10798,2025-06-17,Central,Raipur,Electronics,Keyboard,7,1341.31,0.1,8450.25,3146.7,Debit Card
+ORD-10905,2025-06-17,North,Delhi,Home & Kitchen,Cookware Set,5,3810.15,0.1,17145.67,4333.59,Debit Card
+ORD-10335,2025-06-17,Central,Nagpur,Electronics,Headphones,2,1662.15,0.15,2825.66,1072.41,UPI
+ORD-10916,2025-06-17,West,Mumbai,Home & Kitchen,Cookware Set,1,2976.49,0.1,2678.84,1077.79,Net Banking
+ORD-10612,2025-06-18,East,Bhubaneswar,Furniture,Bookshelf,7,3777.53,0.1,23798.44,6553.15,UPI
+ORD-10176,2025-06-18,North,Jaipur,Clothing,T-Shirt,5,807.91,0.05,3837.57,1180.45,Net Banking
+ORD-10073,2025-06-18,South,Bengaluru,Home & Kitchen,Mixer,5,2740.42,0.2,10961.68,4097.24,UPI
+ORD-10939,2025-06-18,South,Hyderabad,Electronics,Monitor,4,8143.36,0.1,29316.1,8475.85,Debit Card
+ORD-10485,2025-06-18,North,Lucknow,Home & Kitchen,Bedsheet,7,1385.47,0.0,9698.29,3320.14,UPI
+ORD-10647,2025-06-18,North,Chandigarh,Clothing,Jeans,6,1554.87,0.05,8862.76,3267.55,Net Banking
+ORD-10231,2025-06-19,West,Surat,Furniture,Lamp,3,1513.78,0.2,3633.07,1449.37,UPI
+ORD-10277,2025-06-20,East,Guwahati,Electronics,Monitor,1,9910.87,0.15,8424.24,2775.39,UPI
+ORD-10054,2025-06-20,Central,Nagpur,Electronics,Headphones,2,1720.99,0.1,3097.78,955.34,Credit Card
+ORD-11075,2025-06-20,South,Chennai,Clothing,Jeans,3,1873.77,0.1,5059.18,1887.63,Net Banking
+ORD-10474,2025-06-20,North,Jaipur,Home & Kitchen,Cookware Set,2,3432.28,0.05,6521.33,1927.13,Credit Card
+ORD-10710,2025-06-20,South,Bengaluru,Home & Kitchen,Mixer,6,2991.94,0.0,17951.64,6703.42,Cash
+ORD-11102,2025-06-21,East,Guwahati,Furniture,Bookshelf,1,4810.06,0.05,4569.56,1885.12,UPI
+ORD-10124,2025-06-21,North,Jaipur,Electronics,Monitor,5,10122.76,0.1,45552.42,14378.97,UPI
+ORD-10367,2025-06-21,Central,Raipur,Clothing,T-Shirt,1,754.54,0.0,754.54,282.76,UPI
+ORD-10070,2025-06-21,South,Hyderabad,Home & Kitchen,Bedsheet,1,1543.28,0.15,1311.79,399.64,Credit Card
+ORD-10109,2025-06-22,Central,Raipur,Furniture,Bookshelf,4,3796.46,0.1,13667.26,4504.51,Debit Card
+ORD-10290,2025-06-22,East,Bhubaneswar,Clothing,Shoes,2,2690.8,0.05,5112.52,1793.2,UPI
+ORD-10974,2025-06-23,South,Hyderabad,Electronics,Monitor,2,10138.44,0.15,17235.35,6386.35,Cash
+ORD-10709,2025-06-23,Central,Raipur,Furniture,Desk,3,7194.08,0.2,17265.79,5743.93,UPI
+ORD-10944,2025-06-23,South,Kochi,Electronics,Keyboard,4,1260.18,0.05,4788.68,1386.3,UPI
+ORD-10519,2025-06-23,West,Ahmedabad,Electronics,Monitor,7,8876.87,0.2,49710.47,20487.59,Debit Card
+ORD-10076,2025-06-23,East,Patna,Clothing,Jacket,3,3409.24,0.2,8182.18,1473.93,Credit Card
+ORD-10622,2025-06-24,East,Patna,Clothing,Shoes,5,2405.46,0.1,10824.57,3928.25,Net Banking
+ORD-10768,2025-06-24,West,Mumbai,Furniture,Lamp,3,1540.05,0.2,3696.12,692.81,UPI
+ORD-10973,2025-06-24,South,Kochi,Electronics,Monitor,1,9879.53,0.1,8891.58,3283.19,Debit Card
+ORD-10785,2025-06-24,Central,Bhopal,Clothing,Jeans,5,1599.19,0.1,7196.36,1974.15,Net Banking
+ORD-10644,2025-06-25,Central,Raipur,Electronics,Keyboard,7,1346.89,0.05,8956.82,3407.81,UPI
+ORD-11101,2025-06-25,Central,Bhopal,Furniture,Bookshelf,7,4213.11,0.15,25068.0,9810.01,Debit Card
+ORD-10276,2025-06-26,East,Guwahati,Home & Kitchen,Mixer,1,3146.08,0.1,2831.47,767.8,Debit Card
+ORD-11146,2025-06-26,Central,Raipur,Clothing,Jacket,3,2908.01,0.1,7851.63,1533.71,Debit Card
+ORD-11031,2025-06-27,West,Ahmedabad,Clothing,T-Shirt,5,652.91,0.1,2938.09,1009.49,Credit Card
+ORD-10282,2025-06-27,West,Surat,Clothing,T-Shirt,1,598.65,0.1,538.78,129.18,Cash
+ORD-10729,2025-06-28,North,Lucknow,Home & Kitchen,Mixer,5,2429.63,0.15,10325.93,4095.98,UPI
+ORD-11116,2025-06-28,Central,Raipur,Electronics,Mouse,3,741.29,0.1,2001.48,511.22,Credit Card
+ORD-10651,2025-06-28,North,Jaipur,Electronics,Monitor,7,8756.34,0.0,61294.38,25688.83,UPI
+ORD-10444,2025-06-28,North,Chandigarh,Clothing,T-Shirt,7,609.05,0.0,4263.35,1451.64,Debit Card
+ORD-10284,2025-06-29,South,Bengaluru,Electronics,Mouse,6,553.34,0.05,3154.04,1071.6,UPI
+ORD-10235,2025-06-29,Central,Indore,Clothing,Jeans,4,1566.01,0.05,5950.84,2135.81,Credit Card
+ORD-10718,2025-06-29,Central,Indore,Furniture,Office Chair,2,5839.59,0.1,10511.26,4388.5,Debit Card
+ORD-10563,2025-06-29,East,Patna,Electronics,Monitor,1,10788.93,0.0,10788.93,3583.38,UPI
+ORD-10203,2025-06-30,West,Pune,Clothing,Jeans,2,1549.03,0.1,2788.25,920.98,Debit Card
+ORD-11018,2025-06-30,East,Guwahati,Electronics,Keyboard,4,1042.49,0.05,3961.46,849.39,Credit Card
+ORD-10185,2025-06-30,East,Kolkata,Furniture,Lamp,1,1650.87,0.1,1485.78,616.48,UPI
+ORD-11120,2025-06-30,East,Guwahati,Clothing,Jacket,5,3164.01,0.15,13447.04,2622.07,UPI
+ORD-10252,2025-06-30,North,Delhi,Home & Kitchen,Water Bottle,3,505.86,0.0,1517.58,463.41,Cash
+ORD-10055,2025-07-01,East,Guwahati,Electronics,Monitor,6,10640.4,0.1,57458.16,17668.26,UPI
+ORD-10183,2025-07-01,Central,Indore,Home & Kitchen,Bedsheet,7,1338.23,0.1,8430.85,2406.28,Credit Card
+ORD-11162,2025-07-02,West,Pune,Electronics,Keyboard,7,1108.45,0.1,6983.24,2298.79,Credit Card
+ORD-10453,2025-07-02,Central,Raipur,Home & Kitchen,Mixer,6,2691.38,0.1,14533.45,3904.34,Net Banking
+ORD-10405,2025-07-02,West,Ahmedabad,Home & Kitchen,Bedsheet,6,1447.61,0.2,6948.53,2504.97,UPI
+ORD-10406,2025-07-02,North,Jaipur,Furniture,Bookshelf,4,3579.82,0.1,12887.35,4596.04,UPI
+ORD-10021,2025-07-02,North,Lucknow,Electronics,Headphones,3,1530.73,0.1,4132.97,1250.3,UPI
+ORD-10180,2025-07-02,North,Lucknow,Home & Kitchen,Bedsheet,3,1293.46,0.0,3880.38,1396.53,UPI
+ORD-11091,2025-07-03,North,Lucknow,Electronics,Headphones,5,1891.07,0.15,8037.05,3162.95,Net Banking
+ORD-11053,2025-07-03,East,Patna,Home & Kitchen,Mixer,5,3163.97,0.0,15819.85,6481.72,Debit Card
+ORD-10667,2025-07-03,East,Bhubaneswar,Home & Kitchen,Mixer,6,2425.96,0.05,13827.97,2920.94,Net Banking
+ORD-11008,2025-07-03,Central,Bhopal,Home & Kitchen,Water Bottle,6,460.94,0.0,2765.64,1019.36,Debit Card
+ORD-10629,2025-07-04,Central,Indore,Furniture,Office Chair,7,5791.64,0.0,40541.48,10577.16,Debit Card
+ORD-10556,2025-07-04,West,Mumbai,Home & Kitchen,Cookware Set,2,3308.09,0.1,5954.56,1750.75,Cash
+ORD-10420,2025-07-04,North,Lucknow,Clothing,T-Shirt,3,647.74,0.1,1748.9,669.71,UPI
+ORD-10159,2025-07-04,South,Kochi,Furniture,Office Chair,5,5190.55,0.15,22059.84,7238.54,Net Banking
+ORD-11152,2025-07-04,West,Pune,Clothing,Jeans,6,1691.9,0.0,10151.4,1846.43,Net Banking
+ORD-10876,2025-07-04,North,Jaipur,Electronics,Keyboard,2,1317.76,0.1,2371.97,537.3,Credit Card
+ORD-10115,2025-07-04,Central,Indore,Furniture,Bookshelf,6,3657.48,0.2,17555.9,6064.56,UPI
+ORD-10445,2025-07-05,Central,Nagpur,Clothing,Jeans,6,1980.47,0.2,9506.26,2271.55,Cash
+ORD-11051,2025-07-05,Central,Nagpur,Clothing,Jacket,2,2781.82,0.15,4729.09,1216.85,UPI
+ORD-10897,2025-07-05,South,Bengaluru,Furniture,Desk,1,8120.18,0.0,8120.18,2770.79,Debit Card
+ORD-10940,2025-07-05,North,Delhi,Furniture,Bookshelf,1,3730.06,0.2,2984.05,592.75,UPI
+ORD-10017,2025-07-07,South,Kochi,Home & Kitchen,Bedsheet,2,1275.55,0.1,2295.99,908.17,Debit Card
+ORD-10344,2025-07-07,West,Ahmedabad,Electronics,Monitor,2,8339.85,0.15,14177.75,3947.14,UPI
+ORD-11000,2025-07-07,North,Lucknow,Clothing,Shoes,7,2466.78,0.1,15540.71,5018.6,Credit Card
+ORD-10608,2025-07-07,West,Ahmedabad,Electronics,Mouse,3,725.3,0.0,2175.9,868.58,Net Banking
+ORD-10803,2025-07-08,Central,Raipur,Electronics,Headphones,5,1943.2,0.0,9716.0,3063.2,Credit Card
+ORD-10717,2025-07-08,West,Ahmedabad,Clothing,Jeans,4,1664.74,0.05,6326.01,1388.23,Debit Card
+ORD-10549,2025-07-08,Central,Indore,Electronics,Mouse,3,617.23,0.0,1851.69,637.86,Cash
+ORD-11165,2025-07-08,North,Chandigarh,Clothing,Shoes,4,2565.14,0.15,8721.48,1927.69,UPI
+ORD-11010,2025-07-09,West,Pune,Electronics,Mouse,5,718.01,0.05,3410.55,914.7,Credit Card
+ORD-11015,2025-07-09,South,Bengaluru,Clothing,T-Shirt,7,717.02,0.1,4517.23,1200.9,Credit Card
+ORD-10366,2025-07-09,East,Kolkata,Electronics,Keyboard,6,1382.75,0.05,7881.67,1452.31,Net Banking
+ORD-10701,2025-07-09,Central,Bhopal,Clothing,T-Shirt,5,739.62,0.15,3143.38,1046.73,UPI
+ORD-10296,2025-07-10,East,Kolkata,Home & Kitchen,Bedsheet,5,1455.57,0.05,6913.96,1884.55,Credit Card
+ORD-10893,2025-07-10,South,Bengaluru,Electronics,Monitor,5,9383.99,0.0,46919.95,8969.21,Net Banking
+ORD-10712,2025-07-10,East,Guwahati,Home & Kitchen,Water Bottle,6,486.19,0.05,2771.28,948.22,Debit Card
+ORD-10449,2025-07-10,South,Kochi,Clothing,Jeans,7,1792.08,0.0,12544.56,4699.81,Cash
+ORD-10679,2025-07-10,West,Ahmedabad,Clothing,Jacket,1,2935.19,0.2,2348.15,561.78,Debit Card
+ORD-10578,2025-07-11,Central,Bhopal,Electronics,Headphones,1,1811.42,0.0,1811.42,642.14,Net Banking
+ORD-11195,2025-07-11,East,Kolkata,Clothing,T-Shirt,3,681.68,0.1,1840.54,526.81,UPI
+ORD-11074,2025-07-11,West,Ahmedabad,Home & Kitchen,Cookware Set,2,3121.53,0.2,4994.45,1399.6,UPI
+ORD-10997,2025-07-12,West,Mumbai,Furniture,Office Chair,1,6455.85,0.2,5164.68,2134.39,UPI
+ORD-10011,2025-07-12,East,Guwahati,Clothing,T-Shirt,2,756.9,0.1,1362.42,443.92,Net Banking
+ORD-10507,2025-07-13,West,Pune,Furniture,Office Chair,4,5138.2,0.0,20552.8,5226.62,Credit Card
+ORD-10488,2025-07-13,South,Bengaluru,Electronics,Monitor,7,10989.82,0.0,76928.74,21875.8,Credit Card
+ORD-10995,2025-07-13,West,Surat,Home & Kitchen,Bedsheet,7,1325.44,0.0,9278.08,2917.03,UPI
+ORD-11147,2025-07-13,North,Jaipur,Clothing,T-Shirt,5,606.39,0.05,2880.35,583.73,Credit Card
+ORD-11164,2025-07-13,West,Ahmedabad,Electronics,Monitor,6,9853.61,0.05,56165.58,14233.71,Cash
+ORD-10656,2025-07-14,North,Chandigarh,Electronics,Mouse,6,744.46,0.1,4020.08,1101.42,Debit Card
+ORD-10747,2025-07-14,East,Bhubaneswar,Electronics,Monitor,4,8571.63,0.1,30857.87,11122.37,Credit Card
+ORD-10351,2025-07-14,South,Hyderabad,Electronics,Mouse,6,720.42,0.1,3890.27,1171.25,Debit Card
+ORD-10648,2025-07-15,East,Kolkata,Electronics,Mouse,7,599.58,0.05,3987.21,837.79,Credit Card
+ORD-10561,2025-07-15,West,Surat,Furniture,Office Chair,7,6218.77,0.1,39178.25,11209.18,Debit Card
+ORD-10606,2025-07-15,West,Mumbai,Electronics,Mouse,3,578.88,0.0,1736.64,363.06,Credit Card
+ORD-10931,2025-07-16,Central,Raipur,Clothing,Shoes,5,2665.9,0.15,11330.07,2321.18,Credit Card
+ORD-11140,2025-07-16,East,Patna,Home & Kitchen,Cookware Set,2,3001.08,0.0,6002.16,1625.29,UPI
+ORD-10927,2025-07-17,South,Hyderabad,Electronics,Mouse,7,714.82,0.1,4503.37,1597.91,UPI
+ORD-10289,2025-07-17,South,Kochi,Home & Kitchen,Mixer,4,3213.59,0.15,10926.21,2072.67,UPI
+ORD-10877,2025-07-17,West,Mumbai,Home & Kitchen,Bedsheet,4,1641.38,0.0,6565.52,1817.07,Cash
+ORD-10539,2025-07-17,South,Bengaluru,Clothing,Jeans,4,1786.59,0.0,7146.36,2797.67,Credit Card
+ORD-10305,2025-07-18,North,Delhi,Home & Kitchen,Cookware Set,7,3320.07,0.1,20916.44,7107.77,UPI
+ORD-10789,2025-07-18,East,Guwahati,Electronics,Keyboard,4,1020.17,0.0,4080.68,1357.02,Debit Card
+ORD-10917,2025-07-18,East,Kolkata,Clothing,T-Shirt,6,818.5,0.05,4665.45,1928.94,UPI
+ORD-10295,2025-07-18,East,Guwahati,Electronics,Headphones,3,1765.55,0.05,5031.82,1816.31,Credit Card
+ORD-10807,2025-07-18,East,Kolkata,Home & Kitchen,Mixer,1,2464.24,0.2,1971.39,372.11,Debit Card
+ORD-10229,2025-07-19,North,Jaipur,Clothing,T-Shirt,3,748.14,0.0,2244.42,437.9,Cash
+ORD-10983,2025-07-19,South,Chennai,Clothing,Jeans,1,1693.1,0.05,1608.44,324.9,Credit Card
+ORD-10029,2025-07-19,South,Hyderabad,Electronics,Headphones,5,1950.61,0.1,8777.74,3018.52,Cash
+ORD-10057,2025-07-19,West,Surat,Electronics,Mouse,2,646.45,0.1,1163.61,488.07,Net Banking
+ORD-10331,2025-07-19,West,Ahmedabad,Electronics,Monitor,4,10186.47,0.05,38708.59,14817.79,UPI
+ORD-10879,2025-07-20,South,Chennai,Clothing,Jacket,6,3450.67,0.0,20704.02,7349.18,Debit Card
+ORD-10992,2025-07-20,South,Chennai,Electronics,Mouse,2,755.53,0.05,1435.51,379.52,Net Banking
+ORD-10655,2025-07-21,North,Chandigarh,Clothing,Jacket,4,3126.47,0.0,12505.88,3229.85,UPI
+ORD-10762,2025-07-21,West,Mumbai,Home & Kitchen,Bedsheet,2,1648.52,0.0,3297.04,1139.91,UPI
+ORD-10034,2025-07-22,North,Chandigarh,Furniture,Bookshelf,6,4575.92,0.1,24709.97,5880.45,Net Banking
+ORD-10330,2025-07-22,East,Patna,Furniture,Lamp,5,1754.11,0.0,8770.55,1741.06,Credit Card
+ORD-10456,2025-07-22,West,Mumbai,Home & Kitchen,Bedsheet,4,1351.24,0.1,4864.46,1784.41,UPI
+ORD-10755,2025-07-22,North,Jaipur,Electronics,Monitor,2,8775.67,0.15,14918.64,2829.24,Credit Card
+ORD-10132,2025-07-22,North,Delhi,Electronics,Mouse,2,614.99,0.1,1106.98,230.39,Debit Card
+ORD-11084,2025-07-22,Central,Bhopal,Clothing,Shoes,2,2552.42,0.2,4083.87,1348.76,Credit Card
+ORD-10113,2025-07-22,East,Patna,Electronics,Mouse,2,617.23,0.2,987.57,404.09,Net Banking
+ORD-10308,2025-07-22,Central,Raipur,Electronics,Headphones,1,2027.41,0.0,2027.41,422.31,Cash
+ORD-11003,2025-07-23,South,Chennai,Home & Kitchen,Cookware Set,3,3765.98,0.1,10168.15,2209.61,UPI
+ORD-10158,2025-07-23,North,Lucknow,Home & Kitchen,Water Bottle,2,434.78,0.1,782.6,239.68,Net Banking
+ORD-11129,2025-07-23,North,Chandigarh,Home & Kitchen,Mixer,1,2385.63,0.0,2385.63,556.73,UPI
+ORD-10134,2025-07-24,South,Hyderabad,Clothing,T-Shirt,6,611.15,0.05,3483.55,809.12,Debit Card
+ORD-10079,2025-07-26,South,Chennai,Home & Kitchen,Water Bottle,2,515.12,0.0,1030.24,215.34,UPI
+ORD-10706,2025-07-26,South,Hyderabad,Electronics,Mouse,2,631.73,0.0,1263.46,239.0,Credit Card
+ORD-10980,2025-07-26,North,Chandigarh,Home & Kitchen,Water Bottle,2,491.08,0.15,834.84,327.89,Debit Card
+ORD-11189,2025-07-26,West,Surat,Electronics,Monitor,2,10418.0,0.05,19794.2,4763.78,UPI
+ORD-10126,2025-07-26,North,Lucknow,Furniture,Bookshelf,2,4243.98,0.05,8063.56,2570.47,UPI
+ORD-10131,2025-07-26,South,Hyderabad,Electronics,Headphones,3,1973.88,0.15,5033.39,1784.74,UPI
+ORD-11029,2025-07-26,North,Jaipur,Home & Kitchen,Mixer,1,2630.53,0.0,2630.53,597.13,UPI
+ORD-10437,2025-07-27,Central,Indore,Electronics,Keyboard,6,1052.84,0.0,6317.04,2020.87,Cash
+ORD-10116,2025-07-27,East,Kolkata,Home & Kitchen,Cookware Set,2,3976.74,0.1,7158.13,1580.48,Net Banking
+ORD-10978,2025-07-28,East,Guwahati,Home & Kitchen,Bedsheet,6,1519.84,0.0,9119.04,3724.14,Debit Card
+ORD-10570,2025-07-28,West,Surat,Clothing,Shoes,4,2643.94,0.2,8460.61,2246.27,Cash
+ORD-10708,2025-07-28,North,Delhi,Electronics,Keyboard,7,1158.69,0.0,8110.83,2117.73,Cash
+ORD-10922,2025-07-28,South,Chennai,Clothing,Jeans,4,2111.92,0.0,8447.68,2799.61,Credit Card
+ORD-10288,2025-07-28,North,Lucknow,Home & Kitchen,Cookware Set,7,3544.23,0.15,21088.17,7484.76,Credit Card
+ORD-10129,2025-07-29,North,Jaipur,Clothing,Shoes,3,2778.45,0.1,7501.81,1421.29,UPI
+ORD-10535,2025-07-30,West,Mumbai,Home & Kitchen,Water Bottle,7,401.0,0.1,2526.3,918.99,Debit Card
+ORD-10930,2025-07-30,Central,Bhopal,Electronics,Headphones,3,1911.0,0.1,5159.7,1749.16,UPI
+ORD-10597,2025-07-31,West,Mumbai,Furniture,Office Chair,7,4811.12,0.05,31993.95,12808.43,UPI
+ORD-10228,2025-07-31,North,Chandigarh,Electronics,Mouse,3,707.16,0.0,2121.48,586.62,Cash
+ORD-10677,2025-07-31,South,Chennai,Electronics,Headphones,3,1990.71,0.1,5374.92,1398.53,Cash
+ORD-10266,2025-08-01,Central,Bhopal,Clothing,Jacket,6,3008.45,0.1,16245.63,3419.43,Debit Card
+ORD-11161,2025-08-01,East,Patna,Furniture,Lamp,6,1646.6,0.1,8891.64,1759.77,Net Banking
+ORD-10424,2025-08-01,West,Mumbai,Home & Kitchen,Water Bottle,7,527.04,0.15,3135.89,669.27,Credit Card
+ORD-10242,2025-08-02,West,Pune,Electronics,Mouse,2,761.01,0.1,1369.82,374.61,UPI
+ORD-10260,2025-08-03,North,Delhi,Furniture,Bookshelf,3,3898.07,0.1,10524.79,4250.23,Net Banking
+ORD-10985,2025-08-03,East,Guwahati,Electronics,Headphones,2,2123.99,0.15,3610.78,1422.83,Cash
+ORD-10966,2025-08-03,Central,Bhopal,Clothing,Jeans,2,1694.02,0.1,3049.24,930.09,Debit Card
+ORD-11156,2025-08-03,West,Pune,Home & Kitchen,Mixer,6,2409.5,0.15,12288.45,3668.87,UPI
+ORD-11118,2025-08-03,North,Lucknow,Electronics,Headphones,1,1919.55,0.2,1535.64,518.67,Credit Card
+ORD-10786,2025-08-03,West,Ahmedabad,Electronics,Keyboard,1,1272.79,0.0,1272.79,365.69,UPI
+ORD-10548,2025-08-04,South,Kochi,Furniture,Office Chair,6,6183.92,0.05,35248.34,9932.98,Credit Card
+ORD-10981,2025-08-04,East,Kolkata,Clothing,Jeans,6,2068.29,0.2,9927.79,4161.38,UPI
+ORD-10270,2025-08-04,South,Chennai,Home & Kitchen,Cookware Set,6,3867.24,0.15,19722.92,7759.06,Debit Card
+ORD-10698,2025-08-04,West,Mumbai,Electronics,Mouse,1,627.65,0.05,596.27,123.95,Net Banking
+ORD-10688,2025-08-05,East,Guwahati,Electronics,Mouse,1,623.54,0.0,623.54,153.05,Credit Card
+ORD-10520,2025-08-05,South,Bengaluru,Electronics,Mouse,4,634.93,0.15,2158.76,628.46,Debit Card
+ORD-10915,2025-08-05,Central,Raipur,Clothing,Shoes,3,2983.55,0.1,8055.59,2361.43,Cash
+ORD-10468,2025-08-06,West,Mumbai,Furniture,Desk,6,7094.42,0.0,42566.52,7671.78,Credit Card
+ORD-10455,2025-08-06,Central,Bhopal,Home & Kitchen,Bedsheet,5,1576.29,0.2,6305.16,2305.89,Credit Card
+ORD-10665,2025-08-07,East,Bhubaneswar,Home & Kitchen,Mixer,1,2437.42,0.0,2437.42,553.37,Debit Card
+ORD-10394,2025-08-07,East,Bhubaneswar,Electronics,Headphones,1,1824.32,0.05,1733.1,494.72,Credit Card
+ORD-11188,2025-08-07,West,Ahmedabad,Furniture,Office Chair,2,5801.47,0.05,11022.79,3488.57,UPI
+ORD-10720,2025-08-07,North,Chandigarh,Electronics,Headphones,3,1685.97,0.1,4552.12,1859.33,Credit Card
+ORD-10531,2025-08-07,North,Jaipur,Home & Kitchen,Water Bottle,2,504.23,0.0,1008.46,273.57,Net Banking
+ORD-10967,2025-08-08,West,Mumbai,Home & Kitchen,Bedsheet,3,1232.26,0.0,3696.78,857.48,Net Banking
+ORD-11048,2025-08-08,South,Hyderabad,Electronics,Monitor,1,8294.46,0.0,8294.46,2243.77,UPI
+ORD-10494,2025-08-09,North,Jaipur,Clothing,Jacket,4,3594.57,0.15,12221.54,4273.52,Net Banking
+ORD-10137,2025-08-09,West,Mumbai,Furniture,Desk,7,8814.73,0.2,49362.49,14833.25,Debit Card
+ORD-10625,2025-08-09,East,Patna,Clothing,T-Shirt,5,611.35,0.05,2903.91,611.35,Credit Card
+ORD-10193,2025-08-10,North,Delhi,Home & Kitchen,Bedsheet,4,1619.46,0.0,6477.84,1282.67,Net Banking
+ORD-10850,2025-08-10,West,Surat,Electronics,Monitor,1,8186.39,0.1,7367.75,1818.44,UPI
+ORD-11181,2025-08-10,East,Guwahati,Furniture,Office Chair,7,5756.67,0.0,40296.69,12350.33,UPI
+ORD-10490,2025-08-10,East,Guwahati,Home & Kitchen,Bedsheet,2,1491.21,0.1,2684.18,818.12,Net Banking
+ORD-10269,2025-08-12,West,Pune,Electronics,Headphones,2,2090.82,0.1,3763.48,1368.55,UPI
+ORD-10956,2025-08-12,North,Delhi,Home & Kitchen,Bedsheet,7,1455.31,0.0,10187.17,3377.94,UPI
+ORD-10767,2025-08-12,Central,Raipur,Furniture,Desk,7,7435.33,0.15,44240.21,15539.17,Debit Card
+ORD-10896,2025-08-12,South,Bengaluru,Clothing,Jeans,5,1915.25,0.1,8618.62,2211.26,Credit Card
+ORD-10953,2025-08-13,West,Pune,Electronics,Monitor,7,10046.63,0.2,56261.13,18798.48,Cash
+ORD-11135,2025-08-13,West,Mumbai,Electronics,Headphones,1,1534.43,0.05,1457.71,271.42,UPI
+ORD-10672,2025-08-13,West,Mumbai,Electronics,Headphones,6,1859.09,0.1,10039.09,2467.3,UPI
+ORD-10601,2025-08-13,East,Kolkata,Electronics,Keyboard,4,1203.2,0.15,4090.88,1001.76,Credit Card
+ORD-10702,2025-08-13,East,Patna,Home & Kitchen,Cookware Set,2,3091.82,0.1,5565.28,1712.21,UPI
+ORD-10900,2025-08-13,West,Mumbai,Electronics,Headphones,1,2080.21,0.0,2080.21,573.21,Net Banking
+ORD-10323,2025-08-13,East,Patna,Home & Kitchen,Bedsheet,4,1389.44,0.1,5001.98,1551.14,Credit Card
+ORD-10987,2025-08-14,East,Patna,Furniture,Office Chair,7,6010.05,0.2,33656.28,7283.69,Debit Card
+ORD-11200,2025-08-15,West,Surat,Furniture,Desk,6,9007.36,0.05,51341.95,9574.55,Debit Card
+ORD-10675,2025-08-15,North,Delhi,Furniture,Desk,4,8474.24,0.15,28812.42,11816.64,UPI
+ORD-10343,2025-08-15,Central,Raipur,Furniture,Bookshelf,6,3861.18,0.2,18533.66,7347.87,Cash
+ORD-10825,2025-08-16,South,Kochi,Clothing,Jacket,4,2774.5,0.2,8878.4,2229.22,UPI
+ORD-10996,2025-08-17,Central,Raipur,Electronics,Mouse,5,746.88,0.2,2987.52,788.61,Net Banking
+ORD-10240,2025-08-17,East,Kolkata,Home & Kitchen,Bedsheet,1,1446.96,0.0,1446.96,308.95,Debit Card
+ORD-10245,2025-08-18,South,Kochi,Home & Kitchen,Water Bottle,5,394.19,0.05,1872.4,705.2,UPI
+ORD-11171,2025-08-18,Central,Indore,Home & Kitchen,Bedsheet,2,1533.89,0.1,2761.0,766.92,Credit Card
+ORD-10599,2025-08-18,North,Delhi,Clothing,Jeans,3,1936.62,0.05,5519.37,2295.85,UPI
+ORD-10085,2025-08-18,Central,Indore,Clothing,T-Shirt,2,685.76,0.15,1165.79,216.67,Cash
+ORD-10880,2025-08-18,East,Kolkata,Furniture,Lamp,6,1670.37,0.15,8518.89,2732.19,UPI
+ORD-10040,2025-08-19,Central,Nagpur,Clothing,Jeans,7,1764.41,0.05,11733.33,3213.78,Credit Card
+ORD-11111,2025-08-19,South,Bengaluru,Clothing,Jeans,2,1770.73,0.1,3187.31,897.71,Debit Card
+ORD-10192,2025-08-19,West,Mumbai,Electronics,Monitor,2,8775.96,0.05,16674.32,5346.73,UPI
+ORD-11172,2025-08-19,East,Bhubaneswar,Electronics,Monitor,3,8632.0,0.0,25896.0,10081.95,UPI
+ORD-10743,2025-08-20,Central,Raipur,Clothing,Shoes,5,2988.43,0.1,13447.93,4369.57,Credit Card
+ORD-10341,2025-08-20,North,Delhi,Electronics,Monitor,6,9975.6,0.0,59853.6,21672.36,UPI
+ORD-10658,2025-08-20,South,Bengaluru,Electronics,Monitor,5,8608.67,0.05,40891.18,15504.71,UPI
+ORD-10458,2025-08-20,North,Delhi,Electronics,Keyboard,2,1143.71,0.0,2287.42,949.66,UPI
+ORD-10130,2025-08-20,East,Patna,Home & Kitchen,Cookware Set,3,3825.74,0.05,10903.36,4015.5,Debit Card
+ORD-10475,2025-08-20,South,Bengaluru,Furniture,Bookshelf,4,4771.44,0.05,18131.47,3598.98,UPI
+ORD-11196,2025-08-20,North,Jaipur,Clothing,T-Shirt,3,805.89,0.1,2175.9,461.66,Credit Card
+ORD-10958,2025-08-20,South,Hyderabad,Furniture,Bookshelf,6,4788.36,0.05,27293.65,7982.92,Credit Card
+ORD-10782,2025-08-21,West,Mumbai,Electronics,Headphones,5,2075.64,0.0,10378.2,4326.85,UPI
+ORD-10099,2025-08-21,West,Pune,Furniture,Desk,2,8299.35,0.05,15768.76,4129.83,Credit Card
+ORD-11128,2025-08-21,North,Lucknow,Electronics,Monitor,4,9342.17,0.15,31763.38,8727.71,Credit Card
+ORD-10920,2025-08-21,East,Patna,Electronics,Headphones,4,1591.0,0.1,5727.6,1186.27,Net Banking
+ORD-10673,2025-08-21,North,Lucknow,Clothing,T-Shirt,1,663.04,0.0,663.04,233.64,Credit Card
+ORD-11068,2025-08-22,South,Hyderabad,Furniture,Lamp,2,1387.41,0.05,2636.08,484.18,Credit Card
+ORD-10616,2025-08-22,Central,Bhopal,Home & Kitchen,Water Bottle,4,483.85,0.0,1935.4,756.86,Credit Card
+ORD-10600,2025-08-23,Central,Bhopal,Furniture,Lamp,2,1367.83,0.05,2598.88,565.94,Debit Card
+ORD-10569,2025-08-23,South,Chennai,Electronics,Mouse,6,568.66,0.1,3070.76,707.06,Cash
+ORD-10026,2025-08-24,South,Bengaluru,Clothing,Shoes,4,2873.18,0.15,9768.81,3506.78,Net Banking
+ORD-10984,2025-08-25,South,Kochi,Clothing,Shoes,2,2461.9,0.15,4185.23,1492.3,UPI
+ORD-11130,2025-08-25,Central,Indore,Clothing,Jacket,3,3321.2,0.0,9963.6,1921.82,Cash
+ORD-10934,2025-08-25,East,Bhubaneswar,Electronics,Monitor,7,9045.0,0.1,56983.5,22073.55,UPI
+ORD-10244,2025-08-26,South,Chennai,Furniture,Lamp,2,1490.89,0.05,2832.69,835.04,Credit Card
+ORD-10771,2025-08-26,West,Surat,Clothing,T-Shirt,5,804.74,0.1,3621.33,1193.93,Credit Card
+ORD-10502,2025-08-26,North,Chandigarh,Home & Kitchen,Water Bottle,4,430.26,0.15,1462.88,343.78,Credit Card
+ORD-11089,2025-08-26,West,Pune,Clothing,Shoes,1,2906.67,0.05,2761.34,640.44,UPI
+ORD-10824,2025-08-26,North,Delhi,Clothing,Jacket,4,3637.88,0.05,13823.94,4370.87,UPI
+ORD-10652,2025-08-27,East,Bhubaneswar,Furniture,Bookshelf,1,4943.8,0.2,3955.04,1541.85,Credit Card
+ORD-10986,2025-08-27,West,Ahmedabad,Furniture,Bookshelf,6,4487.2,0.0,26923.2,8067.0,Debit Card
+ORD-10123,2025-08-27,North,Delhi,Electronics,Keyboard,4,1193.39,0.2,3818.85,1257.19,Debit Card
+ORD-10003,2025-08-27,North,Chandigarh,Clothing,Jeans,7,1735.82,0.0,12150.74,4983.9,Debit Card
+ORD-10842,2025-08-28,North,Lucknow,Electronics,Monitor,2,8893.25,0.1,16007.85,3460.95,UPI
+ORD-10316,2025-08-29,South,Hyderabad,Furniture,Office Chair,5,5008.61,0.0,25043.05,10247.83,Cash
+ORD-10730,2025-08-29,Central,Indore,Clothing,Shoes,1,2985.51,0.15,2537.68,1030.73,Debit Card
+ORD-10156,2025-08-30,Central,Raipur,Clothing,T-Shirt,5,729.59,0.05,3465.55,801.05,Net Banking
+ORD-10255,2025-08-30,East,Guwahati,Clothing,T-Shirt,7,649.87,0.0,4549.09,1901.21,UPI
+ORD-10446,2025-08-30,Central,Nagpur,Clothing,Shoes,3,3011.96,0.05,8584.09,2290.33,Credit Card
+ORD-10372,2025-08-30,East,Guwahati,Electronics,Headphones,4,1982.34,0.2,6343.49,1268.68,Debit Card
+ORD-10822,2025-08-31,East,Patna,Furniture,Bookshelf,6,4640.74,0.2,22275.55,5275.48,Credit Card
+ORD-10819,2025-08-31,Central,Indore,Clothing,Shoes,2,2424.35,0.05,4606.26,875.99,Credit Card
+ORD-10237,2025-08-31,North,Lucknow,Clothing,Jeans,2,1840.06,0.2,2944.1,675.73,UPI
+ORD-10479,2025-08-31,South,Kochi,Electronics,Headphones,7,1705.42,0.05,11341.04,2152.91,Net Banking
+ORD-10108,2025-08-31,North,Lucknow,Home & Kitchen,Mixer,2,2642.78,0.05,5021.28,1055.27,UPI
+ORD-10162,2025-08-31,Central,Indore,Electronics,Mouse,6,755.23,0.0,4531.38,1087.85,UPI
+ORD-10122,2025-09-01,South,Bengaluru,Clothing,Jacket,6,3565.42,0.1,19253.27,4093.38,Net Banking
+ORD-10311,2025-09-01,South,Kochi,Home & Kitchen,Mixer,2,2425.16,0.15,4122.77,1380.58,Debit Card
+ORD-11049,2025-09-01,North,Delhi,Electronics,Headphones,1,1899.97,0.0,1899.97,632.6,Debit Card
+ORD-10641,2025-09-02,Central,Indore,Clothing,T-Shirt,4,606.91,0.2,1942.11,622.9,Cash
+ORD-10859,2025-09-02,West,Mumbai,Electronics,Mouse,4,554.67,0.1,1996.81,715.68,Credit Card
+ORD-11132,2025-09-02,South,Bengaluru,Clothing,T-Shirt,1,737.64,0.05,700.76,131.58,Credit Card
+ORD-10736,2025-09-02,East,Guwahati,Electronics,Headphones,7,2105.38,0.2,11790.13,4847.73,Credit Card
+ORD-10080,2025-09-02,South,Bengaluru,Clothing,T-Shirt,2,607.2,0.0,1214.4,382.88,Debit Card
+ORD-10283,2025-09-02,South,Hyderabad,Clothing,Jacket,2,3627.07,0.0,7254.14,1434.26,UPI
+ORD-10312,2025-09-03,East,Kolkata,Electronics,Monitor,4,8441.63,0.0,33766.52,9013.31,UPI
+ORD-11071,2025-09-04,North,Jaipur,Electronics,Keyboard,1,1412.13,0.0,1412.13,301.98,UPI
+ORD-10257,2025-09-05,Central,Raipur,Electronics,Keyboard,3,1412.53,0.0,4237.59,1587.07,UPI
+ORD-10416,2025-09-05,North,Lucknow,Furniture,Bookshelf,4,4514.38,0.0,18057.52,3427.72,Debit Card
+ORD-10711,2025-09-05,North,Chandigarh,Electronics,Headphones,5,2042.46,0.05,9701.68,3776.29,Net Banking
+ORD-10049,2025-09-05,West,Surat,Electronics,Mouse,2,574.03,0.0,1148.06,248.95,UPI
+ORD-10827,2025-09-06,South,Bengaluru,Clothing,Jacket,5,3646.54,0.0,18232.7,7095.97,Net Banking
+ORD-10550,2025-09-06,West,Pune,Electronics,Mouse,7,634.3,0.05,4218.09,1210.03,UPI
+ORD-10813,2025-09-07,Central,Raipur,Clothing,Shoes,6,3041.02,0.05,17333.81,3574.46,Debit Card
+ORD-10060,2025-09-07,West,Mumbai,Furniture,Lamp,4,1610.66,0.15,5476.24,2247.12,Credit Card
+ORD-10098,2025-09-07,North,Jaipur,Furniture,Bookshelf,5,4168.09,0.1,18756.41,3705.8,Net Banking
+ORD-10191,2025-09-07,East,Guwahati,Clothing,Jacket,5,3575.91,0.1,16091.59,6361.46,Credit Card
+ORD-10075,2025-09-08,South,Hyderabad,Home & Kitchen,Cookware Set,2,3104.18,0.15,5277.11,1993.03,Credit Card
+ORD-10636,2025-09-08,North,Lucknow,Electronics,Mouse,6,586.63,0.2,2815.82,1030.24,Credit Card
+ORD-10615,2025-09-08,West,Pune,Home & Kitchen,Bedsheet,5,1323.28,0.0,6616.4,1384.07,Debit Card
+ORD-10788,2025-09-08,Central,Indore,Electronics,Monitor,4,8893.77,0.2,28460.06,9141.92,Debit Card
+ORD-11062,2025-09-08,Central,Raipur,Home & Kitchen,Water Bottle,7,470.29,0.05,3127.43,889.72,UPI
+ORD-11149,2025-09-09,West,Ahmedabad,Furniture,Desk,1,6838.19,0.0,6838.19,1247.92,UPI
+ORD-10587,2025-09-09,West,Mumbai,Furniture,Desk,2,7583.92,0.0,15167.84,4812.84,UPI
+ORD-10941,2025-09-10,East,Patna,Furniture,Desk,3,7742.03,0.0,23226.09,7509.67,UPI
+ORD-11183,2025-09-10,South,Kochi,Furniture,Office Chair,7,5928.1,0.0,41496.7,12540.79,Debit Card
+ORD-10422,2025-09-11,Central,Nagpur,Electronics,Mouse,2,737.76,0.1,1327.97,448.1,Credit Card
+ORD-10666,2025-09-11,East,Bhubaneswar,Clothing,Shoes,3,2576.05,0.0,7728.15,2038.75,Credit Card
+ORD-10875,2025-09-12,East,Bhubaneswar,Furniture,Bookshelf,6,4095.34,0.05,23343.44,9079.8,Credit Card
+ORD-10866,2025-09-12,Central,Nagpur,Clothing,Jeans,6,1998.1,0.05,11389.17,3874.75,Cash
+ORD-10008,2025-09-12,East,Guwahati,Furniture,Office Chair,5,5893.98,0.0,29469.9,6345.83,UPI
+ORD-10175,2025-09-12,East,Guwahati,Clothing,Jeans,6,1822.14,0.1,9839.56,2711.0,Debit Card
+ORD-10184,2025-09-12,East,Patna,Furniture,Bookshelf,5,4032.3,0.05,19153.42,7459.6,UPI
+ORD-10932,2025-09-13,East,Patna,Electronics,Monitor,3,9326.35,0.0,27979.05,5334.86,Cash
+ORD-10086,2025-09-13,East,Patna,Electronics,Headphones,4,1701.72,0.1,6126.19,1740.2,Credit Card
+ORD-10204,2025-09-13,West,Mumbai,Electronics,Headphones,4,1801.19,0.05,6844.52,1543.63,UPI
+ORD-10043,2025-09-13,East,Bhubaneswar,Home & Kitchen,Bedsheet,3,1283.36,0.0,3850.08,1134.68,Credit Card
+ORD-11194,2025-09-14,North,Lucknow,Furniture,Bookshelf,2,4227.99,0.05,8033.18,2076.1,Debit Card
+ORD-10223,2025-09-14,Central,Bhopal,Home & Kitchen,Water Bottle,3,423.47,0.05,1206.89,494.6,Credit Card
+ORD-10982,2025-09-14,North,Chandigarh,Home & Kitchen,Mixer,2,2543.86,0.15,4324.56,1449.45,Credit Card
+ORD-11041,2025-09-15,North,Jaipur,Electronics,Keyboard,1,1300.56,0.0,1300.56,433.96,UPI
+ORD-11064,2025-09-15,North,Jaipur,Home & Kitchen,Cookware Set,7,4050.48,0.0,28353.36,7041.39,Net Banking
+ORD-10110,2025-09-15,North,Chandigarh,Furniture,Office Chair,7,5064.0,0.0,35448.0,13284.71,UPI
+ORD-10906,2025-09-16,North,Chandigarh,Home & Kitchen,Water Bottle,7,392.58,0.0,2748.06,687.09,Credit Card
+ORD-10541,2025-09-16,Central,Bhopal,Furniture,Bookshelf,3,4223.64,0.15,10770.28,2157.65,UPI
+ORD-11045,2025-09-16,North,Lucknow,Furniture,Bookshelf,7,3765.41,0.05,25039.98,5268.17,Net Banking
+ORD-11077,2025-09-17,North,Jaipur,Home & Kitchen,Bedsheet,6,1383.76,0.1,7472.3,3059.12,Debit Card
+ORD-10892,2025-09-17,South,Kochi,Home & Kitchen,Water Bottle,7,486.76,0.2,2725.86,671.98,UPI
+ORD-11197,2025-09-18,Central,Indore,Electronics,Mouse,1,569.27,0.0,569.27,113.55,Debit Card
+ORD-10177,2025-09-19,East,Kolkata,Electronics,Keyboard,3,1057.69,0.0,3173.07,1003.75,Debit Card
+ORD-10430,2025-09-19,Central,Bhopal,Home & Kitchen,Mixer,6,2512.31,0.0,15073.86,5611.25,UPI
+ORD-10212,2025-09-19,South,Bengaluru,Furniture,Office Chair,2,5386.19,0.0,10772.38,2766.26,UPI
+ORD-10015,2025-09-19,West,Mumbai,Electronics,Monitor,6,9086.01,0.0,54516.06,11457.34,UPI
+ORD-10774,2025-09-19,Central,Raipur,Electronics,Monitor,2,8452.71,0.0,16905.42,6465.67,Cash
+ORD-10395,2025-09-20,East,Bhubaneswar,Clothing,Jacket,7,3085.6,0.1,19439.28,5381.89,UPI
+ORD-10236,2025-09-20,North,Chandigarh,Electronics,Headphones,3,1760.56,0.05,5017.6,1464.45,Debit Card
+ORD-10697,2025-09-21,West,Ahmedabad,Electronics,Mouse,7,580.02,0.0,4060.14,1265.84,Credit Card
+ORD-10174,2025-09-21,South,Bengaluru,Clothing,Jeans,6,2022.87,0.1,10923.5,2594.32,Credit Card
+ORD-10727,2025-09-21,Central,Indore,Clothing,T-Shirt,6,598.51,0.0,3591.06,1339.94,Debit Card
+ORD-10793,2025-09-21,South,Kochi,Clothing,Jacket,3,3064.63,0.2,7355.11,1794.87,Cash
+ORD-11119,2025-09-21,East,Guwahati,Electronics,Mouse,4,679.57,0.0,2718.28,1125.27,Cash
+ORD-10225,2025-09-21,West,Pune,Clothing,Jeans,1,1682.88,0.1,1514.59,580.95,UPI
+ORD-10461,2025-09-22,West,Ahmedabad,Clothing,Shoes,1,2236.67,0.1,2013.0,582.17,UPI
+ORD-10681,2025-09-22,East,Kolkata,Electronics,Monitor,6,10897.08,0.15,55575.11,10645.98,Credit Card
+ORD-11137,2025-09-22,South,Kochi,Clothing,Shoes,2,2334.92,0.1,4202.86,1021.78,UPI
+ORD-10676,2025-09-22,East,Guwahati,Clothing,T-Shirt,2,696.12,0.05,1322.63,312.4,Debit Card
+ORD-10713,2025-09-23,West,Ahmedabad,Home & Kitchen,Water Bottle,2,426.25,0.05,809.88,220.86,Credit Card
+ORD-10318,2025-09-23,North,Chandigarh,Electronics,Mouse,5,564.09,0.2,2256.36,416.57,Debit Card
+ORD-10317,2025-09-24,South,Bengaluru,Electronics,Monitor,4,9826.44,0.0,39305.76,10879.27,Credit Card
+ORD-11033,2025-09-24,East,Guwahati,Electronics,Mouse,7,583.94,0.15,3474.44,1304.39,Net Banking
+ORD-10737,2025-09-24,South,Bengaluru,Clothing,Shoes,2,2732.94,0.0,5465.88,1648.67,UPI
+ORD-10760,2025-09-24,East,Patna,Electronics,Keyboard,4,1335.98,0.15,4542.33,960.65,UPI
+ORD-10731,2025-09-24,East,Guwahati,Clothing,Shoes,3,2798.63,0.0,8395.89,3126.7,Cash
+ORD-11009,2025-09-25,South,Bengaluru,Home & Kitchen,Bedsheet,2,1444.58,0.05,2744.7,499.65,Debit Card
+ORD-10377,2025-09-26,North,Delhi,Electronics,Monitor,4,8490.53,0.2,27169.7,9553.75,UPI
+ORD-10013,2025-09-26,Central,Indore,Furniture,Bookshelf,4,4899.46,0.15,16658.16,4834.1,UPI
+ORD-11002,2025-09-26,North,Lucknow,Furniture,Office Chair,6,6069.56,0.1,32775.62,8511.78,Credit Card
+ORD-10662,2025-09-26,North,Delhi,Electronics,Headphones,1,2005.35,0.2,1604.28,517.5,Credit Card
+ORD-10886,2025-09-26,North,Delhi,Home & Kitchen,Water Bottle,7,465.02,0.0,3255.14,1049.0,Debit Card
+ORD-10557,2025-09-26,South,Chennai,Electronics,Mouse,1,629.2,0.05,597.74,180.2,Cash
+ORD-10631,2025-09-26,South,Bengaluru,Clothing,T-Shirt,1,762.76,0.0,762.76,267.04,Credit Card
+ORD-10215,2025-09-26,East,Patna,Electronics,Headphones,5,1607.67,0.15,6832.6,1333.33,Debit Card
+ORD-10603,2025-09-27,West,Mumbai,Electronics,Keyboard,2,1218.24,0.1,2192.83,630.28,Debit Card
+ORD-10471,2025-09-27,East,Patna,Clothing,T-Shirt,4,715.85,0.2,2290.72,621.2,UPI
+ORD-10432,2025-09-27,South,Kochi,Furniture,Office Chair,2,5803.59,0.0,11607.18,3618.89,Cash
+ORD-10739,2025-09-27,Central,Indore,Clothing,Jeans,5,1973.29,0.15,8386.48,1759.46,UPI
+ORD-10805,2025-09-27,South,Kochi,Furniture,Desk,4,8093.43,0.15,27517.66,10067.16,UPI
+ORD-10757,2025-09-27,South,Bengaluru,Home & Kitchen,Water Bottle,4,497.91,0.0,1991.64,434.6,Credit Card
+ORD-10059,2025-09-29,North,Chandigarh,Furniture,Lamp,3,1503.24,0.1,4058.75,1120.51,Credit Card
+ORD-11036,2025-09-29,North,Jaipur,Clothing,Jeans,7,1657.71,0.1,10443.57,3015.27,Cash
+ORD-11139,2025-09-29,West,Ahmedabad,Furniture,Lamp,6,1668.05,0.1,9007.47,1743.07,Cash
+ORD-10878,2025-09-29,South,Chennai,Clothing,Jeans,1,1566.01,0.0,1566.01,622.07,UPI
+ORD-10062,2025-09-29,West,Pune,Clothing,Jeans,3,1863.72,0.1,5032.04,1498.82,Net Banking
+ORD-10378,2025-09-30,West,Ahmedabad,Home & Kitchen,Cookware Set,7,4036.63,0.0,28256.41,11088.94,Credit Card
+ORD-10512,2025-09-30,East,Guwahati,Clothing,Shoes,5,2832.69,0.0,14163.45,3571.15,Credit Card
+ORD-10391,2025-09-30,North,Delhi,Electronics,Mouse,5,604.55,0.05,2871.61,963.93,Credit Card
+ORD-10360,2025-10-01,East,Patna,Furniture,Bookshelf,4,3791.06,0.1,13647.82,4845.71,UPI
+ORD-10895,2025-10-01,East,Kolkata,Electronics,Headphones,3,2068.02,0.0,6204.06,2122.15,Credit Card
+ORD-10463,2025-10-01,South,Hyderabad,Furniture,Desk,5,6905.45,0.15,29348.16,10333.04,Debit Card
+ORD-11065,2025-10-02,South,Chennai,Clothing,Jacket,7,3513.41,0.2,19675.1,4943.7,Net Banking
+ORD-10493,2025-10-02,West,Mumbai,Electronics,Keyboard,5,1124.97,0.05,5343.61,1324.12,Net Banking
+ORD-11098,2025-10-03,West,Ahmedabad,Furniture,Desk,1,7838.43,0.1,7054.59,2783.95,UPI
+ORD-10234,2025-10-04,East,Guwahati,Electronics,Monitor,6,10421.59,0.15,53150.11,20582.22,UPI
+ORD-10247,2025-10-04,North,Jaipur,Electronics,Keyboard,3,1410.47,0.0,4231.41,1576.0,Credit Card
+ORD-10042,2025-10-04,West,Ahmedabad,Electronics,Headphones,3,1731.65,0.2,4155.96,1502.53,UPI
+ORD-11073,2025-10-04,South,Chennai,Electronics,Monitor,6,10708.07,0.1,57823.58,15928.85,UPI
+ORD-10051,2025-10-05,East,Kolkata,Electronics,Monitor,3,8580.53,0.2,20593.27,4260.39,Debit Card
+ORD-10014,2025-10-05,South,Chennai,Electronics,Mouse,4,747.49,0.1,2690.96,650.79,Credit Card
+ORD-10742,2025-10-06,Central,Indore,Home & Kitchen,Bedsheet,7,1568.84,0.1,9883.69,3836.96,UPI
+ORD-10714,2025-10-06,West,Mumbai,Clothing,Shoes,5,2698.92,0.1,12145.14,2433.12,Credit Card
+ORD-10207,2025-10-06,East,Guwahati,Home & Kitchen,Water Bottle,7,388.79,0.05,2585.45,746.48,UPI
+ORD-11134,2025-10-06,East,Guwahati,Electronics,Headphones,7,1969.11,0.0,13783.77,5420.72,Net Banking
+ORD-10423,2025-10-07,South,Chennai,Home & Kitchen,Cookware Set,7,4044.35,0.1,25479.41,7556.26,Debit Card
+ORD-10489,2025-10-07,West,Mumbai,Furniture,Desk,7,8704.15,0.0,60929.05,22762.33,UPI
+ORD-10657,2025-10-07,West,Surat,Clothing,T-Shirt,1,820.05,0.05,779.05,262.79,Debit Card
+ORD-10128,2025-10-07,South,Kochi,Electronics,Keyboard,6,1276.68,0.15,6511.07,2065.57,Debit Card
+ORD-10320,2025-10-08,South,Hyderabad,Clothing,Shoes,3,2767.55,0.0,8302.65,2746.43,UPI
+ORD-10089,2025-10-08,North,Chandigarh,Clothing,Jeans,5,1569.25,0.0,7846.25,2895.69,Cash
+ORD-11148,2025-10-08,Central,Raipur,Clothing,Shoes,3,2214.48,0.1,5979.1,2356.51,Credit Card
+ORD-10911,2025-10-09,West,Mumbai,Furniture,Lamp,5,1745.85,0.1,7856.32,3248.48,Cash
+ORD-10645,2025-10-09,East,Kolkata,Home & Kitchen,Water Bottle,3,473.4,0.15,1207.17,235.82,UPI
+ORD-10370,2025-10-09,Central,Bhopal,Electronics,Headphones,7,1961.84,0.15,11672.95,4501.19,UPI
+ORD-10173,2025-10-09,West,Mumbai,Clothing,Jacket,5,3191.86,0.05,15161.34,6052.24,UPI
+ORD-10864,2025-10-09,West,Pune,Electronics,Mouse,6,687.26,0.0,4123.56,1660.64,UPI
+ORD-11058,2025-10-09,West,Surat,Clothing,Shoes,1,2448.57,0.0,2448.57,572.58,Debit Card
+ORD-11061,2025-10-09,West,Surat,Electronics,Headphones,2,1775.43,0.0,3550.86,1076.24,Credit Card
+ORD-10002,2025-10-10,North,Jaipur,Clothing,T-Shirt,6,722.77,0.1,3902.96,730.81,Net Banking
+ORD-10734,2025-10-10,East,Guwahati,Clothing,Shoes,6,2343.76,0.2,11250.05,3070.61,Debit Card
+ORD-10402,2025-10-11,South,Bengaluru,Clothing,Jeans,6,1921.35,0.0,11528.1,3427.52,UPI
+ORD-10815,2025-10-11,West,Mumbai,Home & Kitchen,Cookware Set,6,3552.01,0.1,19180.85,7310.99,Debit Card
+ORD-10836,2025-10-11,North,Jaipur,Clothing,T-Shirt,4,752.94,0.15,2560.0,893.76,UPI
+ORD-10598,2025-10-12,West,Surat,Furniture,Bookshelf,5,4839.99,0.1,21779.95,4093.16,Cash
+ORD-10210,2025-10-12,North,Lucknow,Furniture,Office Chair,1,5586.88,0.2,4469.5,1599.54,Credit Card
+ORD-10112,2025-10-12,Central,Indore,Clothing,Shoes,3,2579.86,0.0,7739.58,2257.6,Net Banking
+ORD-10107,2025-10-12,East,Guwahati,Clothing,Jeans,5,1890.68,0.05,8980.73,2974.45,Credit Card
+ORD-10766,2025-10-12,South,Bengaluru,Clothing,Jacket,1,3425.47,0.05,3254.2,1355.49,UPI
+ORD-10602,2025-10-12,West,Ahmedabad,Furniture,Bookshelf,3,4287.26,0.1,11575.6,3451.26,Net Banking
+ORD-10050,2025-10-12,West,Mumbai,Furniture,Desk,2,8675.05,0.15,14747.58,3098.5,UPI
+ORD-10806,2025-10-13,North,Chandigarh,Furniture,Office Chair,6,6196.27,0.1,33459.86,8913.12,UPI
+ORD-10690,2025-10-13,North,Chandigarh,Home & Kitchen,Mixer,1,3258.4,0.15,2769.64,546.5,Debit Card
+ORD-10025,2025-10-13,North,Delhi,Clothing,T-Shirt,4,726.49,0.1,2615.36,565.27,UPI
+ORD-10278,2025-10-13,Central,Indore,Clothing,Jacket,1,3078.74,0.0,3078.74,903.27,UPI
+ORD-10725,2025-10-14,South,Hyderabad,Home & Kitchen,Water Bottle,7,511.52,0.05,3401.61,980.37,Credit Card
+ORD-10160,2025-10-14,East,Guwahati,Furniture,Lamp,2,1441.74,0.1,2595.13,679.83,Cash
+ORD-10918,2025-10-14,North,Lucknow,Home & Kitchen,Water Bottle,4,432.59,0.05,1643.84,650.78,Credit Card
+ORD-10016,2025-10-14,North,Lucknow,Home & Kitchen,Water Bottle,5,447.6,0.05,2126.1,385.4,Debit Card
+ORD-10955,2025-10-14,East,Patna,Clothing,Jacket,2,2810.68,0.0,5621.36,2181.91,Net Banking
+ORD-10476,2025-10-14,South,Kochi,Clothing,Jacket,6,2866.63,0.2,13759.82,4024.16,Credit Card
+ORD-10613,2025-10-14,West,Mumbai,Home & Kitchen,Bedsheet,6,1511.11,0.05,8613.33,1550.99,UPI
+ORD-10249,2025-10-15,South,Hyderabad,Furniture,Lamp,4,1309.22,0.0,5236.88,2112.59,Debit Card
+ORD-10213,2025-10-15,East,Bhubaneswar,Electronics,Monitor,4,9168.68,0.1,33007.25,10167.48,UPI
+ORD-10106,2025-10-15,West,Ahmedabad,Electronics,Mouse,7,740.86,0.05,4926.72,1949.67,Cash
+ORD-10990,2025-10-15,Central,Bhopal,Electronics,Headphones,1,1993.62,0.15,1694.58,555.98,UPI
+ORD-11133,2025-10-17,South,Kochi,Home & Kitchen,Mixer,1,3022.05,0.1,2719.85,969.54,Debit Card
+ORD-10639,2025-10-17,Central,Indore,Furniture,Bookshelf,3,4267.4,0.0,12802.2,4321.06,Credit Card
+ORD-10559,2025-10-17,West,Surat,Electronics,Keyboard,3,1147.27,0.1,3097.63,917.59,Cash
+ORD-10261,2025-10-17,West,Surat,Electronics,Headphones,6,1587.58,0.2,7620.38,1873.33,UPI
+ORD-10745,2025-10-18,South,Hyderabad,Clothing,T-Shirt,6,612.25,0.1,3306.15,820.03,Credit Card
+ORD-10071,2025-10-18,West,Pune,Clothing,T-Shirt,5,654.55,0.1,2945.47,947.28,UPI
+ORD-10135,2025-10-18,North,Lucknow,Furniture,Lamp,4,1394.17,0.05,5297.85,2000.86,Credit Card
+ORD-10692,2025-10-18,East,Kolkata,Home & Kitchen,Mixer,6,2499.35,0.15,12746.68,2849.03,Debit Card
+ORD-10105,2025-10-18,North,Lucknow,Electronics,Keyboard,4,1216.65,0.1,4379.94,824.74,Net Banking
+ORD-10484,2025-10-18,East,Kolkata,Clothing,Jeans,2,1751.01,0.0,3502.02,1285.83,Credit Card
+ORD-10716,2025-10-19,East,Patna,Electronics,Monitor,4,9420.39,0.1,33913.4,13860.07,Debit Card
+ORD-11012,2025-10-19,East,Guwahati,Home & Kitchen,Bedsheet,4,1650.58,0.1,5942.09,1851.53,Cash
+ORD-10852,2025-10-20,West,Mumbai,Home & Kitchen,Mixer,5,2798.12,0.05,13291.07,5205.44,Net Banking
+ORD-10860,2025-10-20,North,Delhi,Home & Kitchen,Mixer,6,2760.62,0.15,14079.16,5085.77,UPI
+ORD-10686,2025-10-20,West,Pune,Furniture,Desk,3,8615.89,0.0,25847.67,6626.41,UPI
+ORD-10596,2025-10-20,West,Ahmedabad,Clothing,Jeans,1,1657.32,0.1,1491.59,395.9,Credit Card
+ORD-11087,2025-10-20,Central,Indore,Clothing,Jeans,7,1750.15,0.05,11638.5,3952.3,Debit Card
+ORD-10591,2025-10-20,North,Jaipur,Home & Kitchen,Cookware Set,1,3248.36,0.2,2598.69,626.22,Debit Card
+ORD-10551,2025-10-21,North,Chandigarh,Home & Kitchen,Bedsheet,5,1495.13,0.1,6728.09,2286.03,UPI
+ORD-10103,2025-10-21,West,Ahmedabad,Clothing,T-Shirt,7,601.13,0.1,3787.12,816.07,Credit Card
+ORD-10428,2025-10-21,South,Chennai,Home & Kitchen,Cookware Set,1,3905.92,0.0,3905.92,1598.87,Net Banking
+ORD-10092,2025-10-21,North,Delhi,Electronics,Keyboard,1,1360.67,0.05,1292.64,430.99,UPI
+ORD-10654,2025-10-21,Central,Bhopal,Home & Kitchen,Water Bottle,7,408.4,0.0,2858.8,1068.88,UPI
+ORD-10472,2025-10-21,North,Delhi,Electronics,Keyboard,4,1076.77,0.15,3661.02,918.29,Credit Card
+ORD-11199,2025-10-21,East,Kolkata,Home & Kitchen,Cookware Set,1,3421.5,0.15,2908.28,1095.47,UPI
+ORD-10291,2025-10-22,Central,Nagpur,Furniture,Office Chair,6,5818.73,0.1,31421.14,9964.83,Credit Card
+ORD-10837,2025-10-23,Central,Raipur,Electronics,Keyboard,2,1315.71,0.05,2499.85,615.68,Credit Card
+ORD-11001,2025-10-23,North,Chandigarh,Home & Kitchen,Bedsheet,1,1455.12,0.15,1236.85,226.9,Debit Card
+ORD-10227,2025-10-23,East,Patna,Electronics,Mouse,7,588.96,0.15,3504.31,980.51,UPI
+ORD-10336,2025-10-23,West,Surat,Furniture,Desk,4,9328.31,0.15,31716.25,12151.81,Debit Card
+ORD-10885,2025-10-24,West,Pune,Home & Kitchen,Bedsheet,3,1341.09,0.1,3620.94,1015.19,Debit Card
+ORD-10166,2025-10-25,Central,Nagpur,Electronics,Monitor,2,10905.57,0.2,17448.91,5937.53,UPI
+ORD-10514,2025-10-26,East,Guwahati,Clothing,Jacket,5,3015.46,0.1,13569.57,5316.62,Cash
+ORD-10741,2025-10-26,South,Chennai,Home & Kitchen,Bedsheet,2,1590.12,0.0,3180.24,772.75,Cash
+ORD-11025,2025-10-27,South,Bengaluru,Clothing,Shoes,4,2289.47,0.0,9157.88,1752.55,Debit Card
+ORD-10867,2025-10-27,South,Chennai,Home & Kitchen,Mixer,7,3041.24,0.15,18095.38,5528.52,UPI
+ORD-10149,2025-10-27,West,Mumbai,Home & Kitchen,Cookware Set,1,3817.94,0.15,3245.25,1286.84,Credit Card
+ORD-10849,2025-10-27,East,Patna,Clothing,T-Shirt,1,766.6,0.15,651.61,235.1,Net Banking
+ORD-10028,2025-10-28,North,Jaipur,Electronics,Monitor,4,9070.79,0.0,36283.16,14979.13,UPI
+ORD-10433,2025-10-29,East,Guwahati,Clothing,Jacket,6,3430.1,0.1,18522.54,6935.87,UPI
+ORD-10302,2025-10-29,South,Hyderabad,Electronics,Headphones,4,2107.36,0.0,8429.44,3035.27,UPI
+ORD-10794,2025-10-29,South,Chennai,Furniture,Bookshelf,7,4155.61,0.0,29089.27,9066.91,UPI
+ORD-10605,2025-10-29,Central,Raipur,Home & Kitchen,Bedsheet,2,1328.31,0.1,2390.96,579.48,UPI
+ORD-10524,2025-10-29,West,Surat,Electronics,Mouse,4,699.62,0.1,2518.63,802.18,Cash
+ORD-11040,2025-10-29,Central,Bhopal,Clothing,T-Shirt,7,744.74,0.15,4431.2,828.97,Net Banking
+ORD-10553,2025-10-30,West,Mumbai,Electronics,Headphones,5,1921.17,0.2,7684.68,2793.27,Net Banking
+ORD-10334,2025-10-30,East,Guwahati,Clothing,T-Shirt,6,749.04,0.05,4269.53,1463.68,UPI
+ORD-10038,2025-10-30,East,Patna,Clothing,Jacket,5,3546.81,0.1,15960.65,6302.74,Net Banking
+ORD-10482,2025-10-30,West,Mumbai,Furniture,Office Chair,1,6406.24,0.0,6406.24,1888.22,UPI
+ORD-10545,2025-10-31,South,Chennai,Electronics,Mouse,4,563.71,0.1,2029.36,778.96,UPI
+ORD-10388,2025-10-31,South,Kochi,Home & Kitchen,Mixer,6,2884.55,0.1,15576.57,5450.95,UPI
+ORD-10101,2025-10-31,Central,Nagpur,Clothing,T-Shirt,6,654.46,0.15,3337.75,658.87,Credit Card
+ORD-10084,2025-10-31,Central,Bhopal,Electronics,Headphones,3,1634.16,0.15,4167.11,1351.64,Net Banking
+ORD-10090,2025-10-31,West,Surat,Electronics,Monitor,6,9548.31,0.05,54425.37,10638.52,UPI
+ORD-10611,2025-11-01,South,Hyderabad,Electronics,Keyboard,4,1251.45,0.1,4505.22,1292.72,UPI
+ORD-10582,2025-11-01,Central,Indore,Home & Kitchen,Cookware Set,5,3156.93,0.05,14995.42,6172.42,UPI
+ORD-11097,2025-11-01,South,Chennai,Clothing,Shoes,7,2528.72,0.05,16815.99,4045.79,Net Banking
+ORD-11080,2025-11-02,East,Guwahati,Clothing,Shoes,3,2957.62,0.0,8872.86,3213.0,UPI
+ORD-11016,2025-11-02,West,Pune,Electronics,Monitor,5,9244.45,0.1,41600.03,13130.75,Debit Card
+ORD-10868,2025-11-02,Central,Indore,Furniture,Lamp,2,1527.46,0.05,2902.17,743.15,UPI
+ORD-10816,2025-11-02,Central,Nagpur,Clothing,T-Shirt,4,675.71,0.1,2432.56,930.15,Cash
+ORD-10589,2025-11-02,Central,Raipur,Clothing,Jeans,1,1618.28,0.05,1537.37,445.32,UPI
+ORD-10459,2025-11-03,East,Guwahati,Clothing,Jacket,5,3562.87,0.1,16032.91,6204.52,Credit Card
+ORD-11086,2025-11-03,North,Delhi,Clothing,Jacket,6,3193.03,0.0,19158.18,7945.39,Net Banking
+ORD-11125,2025-11-03,West,Pune,Furniture,Bookshelf,3,4681.39,0.05,13341.96,5521.78,UPI
+ORD-10963,2025-11-03,East,Patna,Home & Kitchen,Cookware Set,2,3538.93,0.0,7077.86,1440.63,Credit Card
+ORD-10019,2025-11-03,North,Jaipur,Electronics,Headphones,7,1836.56,0.05,12213.12,4980.14,UPI
+ORD-10513,2025-11-03,East,Kolkata,Home & Kitchen,Bedsheet,5,1251.87,0.0,6259.35,1887.95,UPI
+ORD-11093,2025-11-04,North,Delhi,Electronics,Mouse,4,568.18,0.05,2159.08,879.71,Credit Card
+ORD-11126,2025-11-04,South,Chennai,Home & Kitchen,Mixer,4,2639.01,0.15,8972.63,3727.12,UPI
+ORD-10093,2025-11-04,East,Patna,Electronics,Keyboard,7,1101.33,0.15,6552.91,1290.14,UPI
+ORD-11024,2025-11-04,West,Pune,Electronics,Mouse,5,688.67,0.0,3443.35,844.95,UPI
+ORD-10590,2025-11-04,Central,Indore,Electronics,Monitor,6,10596.41,0.0,63578.46,17468.66,Credit Card
+ORD-10865,2025-11-05,Central,Raipur,Furniture,Lamp,6,1764.67,0.1,9529.22,2801.37,Credit Card
+ORD-11144,2025-11-05,West,Surat,Electronics,Headphones,3,1923.34,0.05,5481.52,2009.71,Debit Card
+ORD-10361,2025-11-05,West,Pune,Furniture,Office Chair,6,5499.33,0.0,32995.98,12329.88,Credit Card
+ORD-10775,2025-11-05,East,Guwahati,Home & Kitchen,Water Bottle,4,515.15,0.0,2060.6,431.05,Cash
+ORD-10723,2025-11-05,South,Kochi,Electronics,Keyboard,5,1336.59,0.0,6682.95,1609.16,Credit Card
+ORD-11163,2025-11-06,Central,Raipur,Electronics,Mouse,6,624.39,0.15,3184.39,848.68,UPI
+ORD-10477,2025-11-06,South,Chennai,Electronics,Monitor,5,8901.23,0.05,42280.84,11171.26,Credit Card
+ORD-10650,2025-11-06,West,Surat,Furniture,Lamp,3,1718.47,0.05,4897.64,1005.83,UPI
+ORD-11158,2025-11-07,South,Hyderabad,Electronics,Headphones,2,1654.74,0.05,3144.01,959.86,Credit Card
+ORD-11150,2025-11-07,North,Jaipur,Furniture,Desk,7,8607.82,0.0,60254.74,18650.97,Debit Card
+ORD-10856,2025-11-07,West,Surat,Electronics,Keyboard,1,1362.08,0.1,1225.87,440.09,Debit Card
+ORD-10882,2025-11-07,South,Chennai,Home & Kitchen,Cookware Set,2,3377.52,0.1,6079.54,1875.39,Net Banking
+ORD-10780,2025-11-07,West,Mumbai,Electronics,Headphones,3,1609.7,0.1,4346.19,982.39,Cash
+ORD-10560,2025-11-07,Central,Indore,Electronics,Headphones,2,1786.14,0.0,3572.28,846.04,UPI
+ORD-11007,2025-11-07,North,Chandigarh,Clothing,Jeans,6,1680.81,0.0,10084.86,3303.8,UPI
+ORD-10297,2025-11-07,South,Hyderabad,Furniture,Desk,3,8122.6,0.05,23149.41,5178.98,Debit Card
+ORD-10643,2025-11-08,North,Chandigarh,Clothing,Shoes,1,2762.09,0.15,2347.78,500.46,Credit Card
+ORD-11127,2025-11-08,East,Guwahati,Clothing,Shoes,3,2929.16,0.2,7029.98,2845.58,Cash
+ORD-10146,2025-11-08,Central,Raipur,Electronics,Headphones,5,2120.48,0.0,10602.4,3923.74,Credit Card
+ORD-10835,2025-11-08,Central,Indore,Clothing,Shoes,6,2991.54,0.15,15256.85,3431.69,UPI
+ORD-10232,2025-11-09,East,Bhubaneswar,Home & Kitchen,Bedsheet,3,1354.09,0.05,3859.16,1235.4,UPI
+ORD-10125,2025-11-09,West,Surat,Electronics,Monitor,6,8664.08,0.0,51984.48,15624.69,Credit Card
+ORD-11042,2025-11-09,South,Hyderabad,Clothing,T-Shirt,4,718.7,0.2,2299.84,909.0,UPI
+ORD-10151,2025-11-09,West,Pune,Electronics,Keyboard,1,1073.48,0.2,858.78,277.82,UPI
+ORD-10006,2025-11-10,South,Hyderabad,Clothing,T-Shirt,6,773.73,0.15,3946.02,957.05,Cash
+ORD-10610,2025-11-10,Central,Bhopal,Clothing,Shoes,7,2461.72,0.0,17232.04,5407.3,Debit Card
+ORD-10037,2025-11-10,Central,Bhopal,Home & Kitchen,Bedsheet,2,1407.05,0.1,2532.69,529.82,UPI
+ORD-10668,2025-11-11,North,Lucknow,Home & Kitchen,Cookware Set,5,3928.14,0.15,16694.6,5481.67,Debit Card
+ORD-10427,2025-11-12,West,Surat,Clothing,Jeans,3,2005.62,0.05,5716.02,1736.46,Debit Card
+ORD-10829,2025-11-12,East,Patna,Electronics,Mouse,1,727.03,0.0,727.03,269.11,UPI
+ORD-10492,2025-11-13,Central,Nagpur,Furniture,Lamp,1,1493.98,0.15,1269.88,492.12,Net Banking
+ORD-10504,2025-11-13,East,Bhubaneswar,Home & Kitchen,Bedsheet,3,1650.39,0.0,4951.17,1463.05,Credit Card
+ORD-11023,2025-11-14,Central,Bhopal,Home & Kitchen,Cookware Set,5,3007.32,0.05,14284.77,4061.09,UPI
+ORD-10921,2025-11-15,North,Delhi,Electronics,Monitor,3,8802.4,0.2,21125.76,3993.55,Credit Card
+ORD-10396,2025-11-16,West,Ahmedabad,Clothing,Jeans,3,1610.22,0.05,4589.13,944.22,UPI
+ORD-10558,2025-11-16,North,Jaipur,Electronics,Mouse,5,685.08,0.05,3254.13,1264.7,Credit Card
+ORD-10781,2025-11-17,West,Mumbai,Furniture,Bookshelf,2,4126.37,0.05,7840.1,1655.78,Credit Card
+ORD-10812,2025-11-17,West,Mumbai,Clothing,Jacket,3,3532.86,0.0,10598.58,3460.53,UPI
+ORD-10517,2025-11-18,North,Chandigarh,Electronics,Keyboard,4,1093.47,0.1,3936.49,1586.09,Net Banking
+ORD-11141,2025-11-18,East,Patna,Furniture,Bookshelf,3,3572.6,0.15,9110.13,3034.93,UPI
+ORD-10904,2025-11-19,North,Chandigarh,Furniture,Lamp,4,1440.26,0.0,5761.04,2059.43,Net Banking
+ORD-11004,2025-11-20,South,Bengaluru,Electronics,Monitor,5,9383.35,0.0,46916.75,9033.93,Net Banking
+ORD-10375,2025-11-20,Central,Indore,Furniture,Desk,6,8943.34,0.15,45611.03,11542.67,UPI
+ORD-10035,2025-11-21,North,Delhi,Clothing,Jeans,7,2002.84,0.1,12617.89,4064.09,UPI
+ORD-10565,2025-11-21,North,Delhi,Electronics,Monitor,2,10217.07,0.0,20434.14,5268.34,UPI
+ORD-10358,2025-11-22,North,Delhi,Home & Kitchen,Mixer,2,3266.47,0.15,5553.0,1478.06,Debit Card
+ORD-10362,2025-11-22,South,Kochi,Clothing,T-Shirt,6,693.59,0.2,3329.23,1319.72,UPI
+ORD-10389,2025-11-22,North,Delhi,Electronics,Monitor,1,9050.68,0.0,9050.68,2858.49,Debit Card
+ORD-10048,2025-11-22,East,Bhubaneswar,Electronics,Monitor,6,9344.22,0.15,47655.52,11181.67,UPI
+ORD-10579,2025-11-23,West,Pune,Electronics,Mouse,6,651.96,0.15,3325.0,755.99,UPI
+ORD-10364,2025-11-23,East,Kolkata,Home & Kitchen,Mixer,1,3144.16,0.1,2829.74,689.27,Debit Card
+ORD-10740,2025-11-24,Central,Bhopal,Electronics,Monitor,3,10294.03,0.1,27793.88,6844.45,UPI
+ORD-10095,2025-11-24,West,Mumbai,Home & Kitchen,Water Bottle,4,442.09,0.05,1679.94,323.09,Credit Card
+ORD-10828,2025-11-24,South,Hyderabad,Electronics,Headphones,4,1719.4,0.0,6877.6,1896.37,Debit Card
+ORD-10304,2025-11-24,Central,Indore,Furniture,Lamp,5,1358.13,0.1,6111.59,1415.87,UPI
+ORD-10179,2025-11-25,North,Jaipur,Clothing,Jeans,3,1981.23,0.0,5943.69,1204.25,Credit Card
+ORD-10592,2025-11-26,North,Chandigarh,Electronics,Headphones,3,1654.4,0.0,4963.2,1156.46,UPI
+ORD-10220,2025-11-26,South,Hyderabad,Clothing,Shoes,6,2479.91,0.15,12647.54,2990.62,Cash
+ORD-11037,2025-11-26,North,Jaipur,Furniture,Bookshelf,1,4667.8,0.0,4667.8,1689.11,Cash
+ORD-10067,2025-11-27,West,Pune,Clothing,Jeans,1,2109.82,0.05,2004.33,512.1,UPI
+ORD-10345,2025-11-27,South,Chennai,Clothing,T-Shirt,2,800.43,0.15,1360.73,343.49,UPI
+ORD-11108,2025-11-28,North,Lucknow,Home & Kitchen,Mixer,3,3126.21,0.0,9378.63,2756.28,Cash
+ORD-11154,2025-11-28,North,Delhi,Home & Kitchen,Cookware Set,4,3122.07,0.1,11239.45,2623.46,Debit Card
+ORD-10202,2025-11-28,South,Hyderabad,Electronics,Headphones,2,1558.14,0.0,3116.28,1204.29,Credit Card
+ORD-10843,2025-11-28,South,Chennai,Electronics,Mouse,5,653.75,0.05,3105.31,867.21,Net Banking
+ORD-10840,2025-11-29,West,Mumbai,Electronics,Monitor,1,10552.64,0.05,10025.01,3616.67,UPI
+ORD-10943,2025-11-30,South,Bengaluru,Home & Kitchen,Bedsheet,5,1598.37,0.1,7192.66,1825.4,UPI
+ORD-10529,2025-12-01,South,Hyderabad,Clothing,Jeans,7,1938.71,0.05,12892.42,3206.0,Net Banking
+ORD-11170,2025-12-01,North,Delhi,Clothing,Jeans,1,1895.94,0.1,1706.35,582.17,Cash
+ORD-10324,2025-12-01,West,Mumbai,Furniture,Bookshelf,4,4144.98,0.0,16579.92,5330.35,Credit Card
+ORD-10642,2025-12-01,Central,Indore,Home & Kitchen,Cookware Set,6,3451.13,0.15,17600.76,5940.61,UPI
+ORD-10153,2025-12-01,South,Kochi,Home & Kitchen,Bedsheet,2,1295.18,0.0,2590.36,548.69,UPI
+ORD-11081,2025-12-02,West,Mumbai,Clothing,Jeans,2,1662.07,0.05,3157.93,817.0,Debit Card
+ORD-11103,2025-12-02,Central,Nagpur,Clothing,T-Shirt,3,796.05,0.05,2268.74,719.5,UPI
+ORD-10969,2025-12-02,North,Jaipur,Home & Kitchen,Mixer,3,2703.88,0.05,7706.06,2535.72,Net Banking
+ORD-10715,2025-12-02,North,Chandigarh,Furniture,Bookshelf,7,3663.28,0.15,21796.52,4392.02,Credit Card
+ORD-10669,2025-12-02,Central,Bhopal,Clothing,Jacket,6,3492.35,0.2,16763.28,5822.91,Net Banking
+ORD-10804,2025-12-02,Central,Bhopal,Clothing,T-Shirt,1,712.75,0.0,712.75,216.3,UPI
+ORD-10530,2025-12-03,South,Bengaluru,Electronics,Keyboard,2,1239.19,0.05,2354.46,457.72,Debit Card
+ORD-10061,2025-12-03,South,Kochi,Clothing,Shoes,2,2665.95,0.1,4798.71,1667.09,Net Banking
+ORD-10733,2025-12-03,Central,Raipur,Home & Kitchen,Bedsheet,6,1339.01,0.2,6427.25,2238.65,UPI
+ORD-11006,2025-12-03,West,Surat,Furniture,Office Chair,6,5714.31,0.05,32571.57,13438.34,Net Banking
+ORD-10577,2025-12-04,West,Ahmedabad,Electronics,Keyboard,5,1041.0,0.05,4944.75,1258.24,UPI
+ORD-10586,2025-12-04,South,Chennai,Furniture,Bookshelf,2,4297.53,0.15,7305.8,1354.48,Credit Card
+ORD-10527,2025-12-04,North,Lucknow,Electronics,Monitor,1,8564.92,0.2,6851.94,2521.97,Net Banking
+ORD-10264,2025-12-04,East,Patna,Electronics,Headphones,5,1815.94,0.1,8171.73,3335.88,Credit Card
+ORD-10452,2025-12-04,South,Bengaluru,Home & Kitchen,Cookware Set,2,4116.34,0.05,7821.05,3118.93,UPI
+ORD-11067,2025-12-04,North,Lucknow,Clothing,Jacket,4,2885.37,0.0,11541.48,3703.59,UPI
+ORD-10438,2025-12-05,East,Guwahati,Electronics,Headphones,7,2058.67,0.1,12969.62,4698.72,Credit Card
+ORD-10421,2025-12-05,South,Kochi,Clothing,Shoes,4,2403.26,0.05,9132.39,2803.38,Credit Card
+ORD-10862,2025-12-05,East,Patna,Electronics,Monitor,3,10198.19,0.0,30594.57,6381.93,Credit Card
+ORD-10024,2025-12-05,North,Delhi,Electronics,Headphones,3,2075.78,0.0,6227.34,2334.02,UPI
+ORD-11182,2025-12-05,Central,Raipur,Furniture,Desk,4,8250.56,0.15,28051.9,11672.23,Debit Card
+ORD-10499,2025-12-05,South,Bengaluru,Clothing,Jacket,2,2908.11,0.0,5816.22,1375.22,Cash
+ORD-10722,2025-12-06,Central,Bhopal,Furniture,Office Chair,2,6278.34,0.05,11928.85,3318.78,UPI
+ORD-10693,2025-12-06,South,Kochi,Electronics,Mouse,2,628.01,0.1,1130.42,353.88,UPI
+ORD-11143,2025-12-06,South,Hyderabad,Home & Kitchen,Mixer,7,2980.08,0.05,19817.53,6370.95,Credit Card
+ORD-10470,2025-12-07,Central,Bhopal,Home & Kitchen,Cookware Set,2,4114.86,0.15,6995.26,1378.46,UPI
+ORD-10491,2025-12-07,South,Hyderabad,Furniture,Bookshelf,6,4326.95,0.0,25961.7,8456.92,UPI
+ORD-10382,2025-12-08,Central,Bhopal,Home & Kitchen,Bedsheet,3,1633.37,0.1,4410.1,1173.09,Debit Card
+ORD-10754,2025-12-08,East,Kolkata,Electronics,Keyboard,4,1085.58,0.05,4125.2,1131.24,UPI
+ORD-10348,2025-12-08,West,Mumbai,Home & Kitchen,Cookware Set,3,3268.24,0.0,9804.72,1799.29,Debit Card
+ORD-10409,2025-12-08,South,Bengaluru,Home & Kitchen,Bedsheet,1,1555.83,0.05,1478.04,340.7,UPI
+ORD-10680,2025-12-08,West,Surat,Home & Kitchen,Water Bottle,3,470.95,0.05,1342.21,446.56,Cash
+ORD-10764,2025-12-08,West,Surat,Electronics,Monitor,3,8191.86,0.0,24575.58,9985.2,Debit Card
+ORD-10319,2025-12-09,North,Lucknow,Electronics,Keyboard,6,1311.6,0.0,7869.6,2453.02,Credit Card
+ORD-10181,2025-12-09,West,Surat,Home & Kitchen,Water Bottle,1,460.73,0.1,414.66,88.57,Net Banking
+ORD-10286,2025-12-09,West,Pune,Electronics,Mouse,3,754.67,0.2,1811.21,581.96,Debit Card
+ORD-10081,2025-12-10,North,Lucknow,Clothing,T-Shirt,6,633.81,0.0,3802.86,811.56,Cash
+ORD-10936,2025-12-10,East,Guwahati,Furniture,Bookshelf,3,4579.42,0.1,12364.43,3535.79,Debit Card
+ORD-11109,2025-12-10,North,Lucknow,Electronics,Monitor,3,8578.74,0.0,25736.22,5243.96,Credit Card
+ORD-10949,2025-12-12,Central,Indore,Clothing,Jeans,6,2032.82,0.1,10977.23,3846.71,Debit Card
+ORD-10694,2025-12-12,North,Delhi,Clothing,Jacket,7,3703.83,0.1,23334.13,8802.12,Debit Card
+ORD-10383,2025-12-12,East,Bhubaneswar,Home & Kitchen,Water Bottle,2,461.7,0.05,877.23,346.28,Debit Card
+ORD-10926,2025-12-12,South,Kochi,Electronics,Keyboard,4,1065.77,0.2,3410.46,770.18,Cash
+ORD-10763,2025-12-13,North,Delhi,Clothing,Jeans,1,1763.9,0.1,1587.51,348.23,Debit Card
+ORD-10571,2025-12-13,Central,Raipur,Furniture,Office Chair,7,5042.94,0.0,35300.58,6540.13,Credit Card
+ORD-10965,2025-12-13,East,Kolkata,Electronics,Keyboard,1,1082.43,0.2,865.94,244.11,Credit Card
+ORD-10640,2025-12-13,Central,Bhopal,Home & Kitchen,Water Bottle,5,454.96,0.0,2274.8,764.33,Debit Card
+ORD-10671,2025-12-14,West,Surat,Furniture,Desk,4,8563.96,0.15,29117.46,8151.77,Net Banking
+ORD-10340,2025-12-14,South,Kochi,Clothing,Shoes,3,2771.05,0.1,7481.84,1856.46,Cash
+ORD-10776,2025-12-14,North,Delhi,Electronics,Mouse,6,750.66,0.0,4503.96,1493.2,Credit Card
+ORD-10448,2025-12-15,North,Lucknow,Home & Kitchen,Bedsheet,2,1454.97,0.1,2618.95,994.81,Net Banking
+ORD-10293,2025-12-15,South,Hyderabad,Home & Kitchen,Cookware Set,3,3897.56,0.1,10523.41,2282.29,Net Banking
+ORD-10274,2025-12-16,West,Mumbai,Electronics,Keyboard,2,1112.16,0.15,1890.67,727.91,UPI
+ORD-11054,2025-12-16,South,Bengaluru,Clothing,T-Shirt,5,775.16,0.15,3294.43,720.39,Net Banking
+ORD-11083,2025-12-16,North,Chandigarh,Home & Kitchen,Mixer,5,2908.22,0.1,13086.99,4265.58,UPI
+ORD-10684,2025-12-16,Central,Bhopal,Home & Kitchen,Water Bottle,7,417.84,0.15,2486.15,992.87,UPI
+ORD-10515,2025-12-17,West,Mumbai,Electronics,Headphones,5,2008.9,0.0,10044.5,2737.5,Debit Card
+ORD-10649,2025-12-17,East,Kolkata,Electronics,Headphones,6,2030.61,0.1,10965.29,3123.9,UPI
+ORD-10195,2025-12-17,North,Chandigarh,Clothing,Shoes,7,2568.0,0.1,16178.4,6198.61,Debit Card
+ORD-10751,2025-12-17,West,Mumbai,Home & Kitchen,Bedsheet,1,1306.08,0.0,1306.08,291.27,Credit Card
+ORD-10683,2025-12-17,North,Jaipur,Clothing,Jacket,3,3481.99,0.0,10445.97,2308.88,UPI
+ORD-10451,2025-12-17,Central,Indore,Clothing,T-Shirt,6,768.55,0.05,4380.73,1478.43,UPI
+ORD-10200,2025-12-18,South,Kochi,Furniture,Office Chair,6,5192.5,0.05,29597.25,6423.55,Credit Card
+ORD-10503,2025-12-18,South,Hyderabad,Electronics,Mouse,7,738.08,0.05,4908.23,1491.85,Net Banking
+ORD-10999,2025-12-18,North,Chandigarh,Home & Kitchen,Mixer,6,2785.99,0.05,15880.14,3217.72,Cash
+ORD-10337,2025-12-18,North,Chandigarh,Home & Kitchen,Mixer,6,2690.82,0.0,16144.92,6735.11,UPI
+ORD-10853,2025-12-18,East,Patna,Clothing,Jeans,6,1828.02,0.1,9871.31,2017.67,Debit Card
+ORD-10466,2025-12-19,South,Chennai,Home & Kitchen,Mixer,2,3032.57,0.0,6065.14,1863.26,UPI
+ORD-10609,2025-12-19,East,Kolkata,Clothing,Jeans,5,1695.55,0.1,7629.98,1581.75,UPI
+ORD-10797,2025-12-20,East,Bhubaneswar,Furniture,Desk,6,9415.25,0.1,50842.35,16970.96,UPI
+ORD-10417,2025-12-20,North,Lucknow,Home & Kitchen,Bedsheet,4,1538.98,0.1,5540.33,2098.01,Credit Card
+ORD-10355,2025-12-20,North,Delhi,Electronics,Monitor,2,8432.1,0.1,15177.78,3530.04,Debit Card
+ORD-10208,2025-12-20,West,Mumbai,Home & Kitchen,Cookware Set,2,3497.65,0.15,5946.01,2035.1,Credit Card
+ORD-10861,2025-12-20,East,Kolkata,Electronics,Mouse,2,644.29,0.0,1288.58,259.84,Debit Card
+ORD-10064,2025-12-20,South,Hyderabad,Clothing,Jacket,6,2740.87,0.05,15622.96,5819.95,Debit Card
+ORD-10959,2025-12-21,North,Delhi,Home & Kitchen,Mixer,6,2744.58,0.05,15644.11,5519.09,Credit Card
+ORD-10046,2025-12-21,South,Bengaluru,Electronics,Mouse,3,617.81,0.1,1668.09,661.77,Cash
+ORD-10404,2025-12-21,East,Bhubaneswar,Clothing,Jeans,1,1621.59,0.1,1459.43,582.71,Cash
+ORD-10441,2025-12-22,North,Jaipur,Electronics,Monitor,7,9601.89,0.0,67213.23,26704.27,UPI
+ORD-10325,2025-12-22,South,Hyderabad,Electronics,Mouse,6,650.68,0.0,3904.08,1405.89,UPI
+ORD-10947,2025-12-22,North,Chandigarh,Electronics,Monitor,4,8404.42,0.0,33617.68,11543.31,UPI
+ORD-10012,2025-12-23,South,Chennai,Electronics,Keyboard,1,1046.6,0.0,1046.6,435.13,Credit Card
+ORD-10894,2025-12-24,Central,Indore,Clothing,Jeans,4,1612.87,0.05,6128.91,2230.87,UPI
+ORD-10914,2025-12-24,North,Chandigarh,Home & Kitchen,Cookware Set,2,3895.41,0.15,6622.2,1613.26,Credit Card
+ORD-10594,2025-12-24,South,Chennai,Furniture,Bookshelf,2,4850.84,0.1,8731.51,2797.32,Net Banking
+ORD-10851,2025-12-24,South,Kochi,Electronics,Mouse,1,569.35,0.0,569.35,187.07,Cash
+ORD-11198,2025-12-25,South,Hyderabad,Clothing,Jacket,6,3394.46,0.15,17311.75,4790.97,Debit Card
+ORD-10141,2025-12-25,North,Jaipur,Furniture,Lamp,1,1407.7,0.1,1266.93,246.65,UPI
+ORD-10555,2025-12-26,West,Pune,Home & Kitchen,Bedsheet,4,1483.79,0.15,5044.89,1826.47,Cash
+ORD-10772,2025-12-27,Central,Nagpur,Home & Kitchen,Bedsheet,3,1400.43,0.0,4201.29,1190.64,UPI
+ORD-11082,2025-12-28,East,Bhubaneswar,Electronics,Mouse,2,759.42,0.1,1366.96,379.81,Credit Card
+ORD-11088,2025-12-28,South,Kochi,Furniture,Lamp,1,1605.56,0.1,1445.0,524.67,UPI
+ORD-10347,2025-12-28,East,Bhubaneswar,Clothing,Jeans,2,1613.93,0.0,3227.86,689.72,Debit Card
+ORD-10265,2025-12-28,Central,Raipur,Clothing,Jacket,3,3480.55,0.1,9397.49,2164.63,Debit Card
+ORD-10356,2025-12-29,East,Bhubaneswar,Electronics,Keyboard,4,1236.54,0.2,3956.93,831.12,Net Banking
+ORD-10145,2025-12-29,North,Jaipur,Furniture,Desk,5,8848.09,0.15,37604.38,12379.5,Cash
+ORD-11056,2025-12-30,West,Surat,Home & Kitchen,Mixer,5,2995.51,0.15,12730.92,3632.36,Net Banking
+ORD-10161,2025-12-30,Central,Raipur,Electronics,Headphones,7,1864.73,0.05,12400.45,5043.88,UPI
+ORD-10691,2025-12-30,North,Chandigarh,Furniture,Desk,6,7927.1,0.1,42806.34,17035.06,Cash
+ORD-10810,2025-12-30,East,Guwahati,Furniture,Bookshelf,3,3673.44,0.15,9367.27,3850.32,UPI
+ORD-10511,2025-12-30,Central,Nagpur,Clothing,Shoes,3,2463.16,0.15,6281.06,1800.57,Debit Card
+ORD-11117,2025-12-30,South,Bengaluru,Electronics,Monitor,3,10669.89,0.2,25607.74,5489.34,UPI
+ORD-11169,2025-12-31,East,Guwahati,Home & Kitchen,Cookware Set,3,3249.12,0.1,8772.62,3353.73,Net Banking
+ORD-10401,2025-12-31,Central,Raipur,Home & Kitchen,Mixer,4,3218.25,0.15,10942.05,2461.94,Credit Card
+ORD-10820,2025-12-31,East,Bhubaneswar,Clothing,Jeans,7,1783.89,0.05,11862.87,4552.72,Debit Card
